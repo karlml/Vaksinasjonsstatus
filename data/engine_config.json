@@ -1,0 +1,95 @@
+{
+  "id": "default",
+  "offers_yellow_fever": true,
+  "duration_thresholds": {
+    "recommended_for_many_weeks": 1,
+    "typhoid_weeks": 2,
+    "rabies_weeks": 4,
+    "hep_b_weeks": 4,
+    "japanese_encephalitis_weeks": 4,
+    "polio_exit_requirement_weeks": 4
+  },
+  "activities": {
+    "animal_contact": [
+      "rabies"
+    ],
+    "forest_hiking": [
+      "tbe"
+    ],
+    "student_exchange": [
+      "meningococcal"
+    ],
+    "healthcare_work": [
+      "hep_b",
+      "bcg",
+      "cholera"
+    ],
+    "sexual_risk": [
+      "hep_b"
+    ],
+    "backpacking": [
+      "typhoid",
+      "hep_a",
+      "japanese_encephalitis"
+    ],
+    "festival": [
+      "influenza",
+      "meningococcal"
+    ],
+    "sailing": [
+      "typhoid",
+      "rabies"
+    ],
+    "humanitarian_work": [
+      "hep_b",
+      "cholera",
+      "typhoid",
+      "bcg"
+    ]
+  },
+  "conditions": {
+    "tourist": {
+      "recommended_for_many_multiplier": 1,
+      "individual_risk_boost": false
+    },
+    "stay_with_locals": {
+      "recommended_for_many_multiplier": 0,
+      "individual_risk_boost": true
+    },
+    "simple_conditions": {
+      "recommended_for_many_multiplier": 0,
+      "individual_risk_boost": true
+    }
+  },
+  "doctor_review_flags": [
+    "pregnant",
+    "breastfeeding",
+    "serious_allergy",
+    "vaccine_or_egg_allergy",
+    "immunosuppressed",
+    "bleeding_condition",
+    "fever_or_infection",
+    "complex_multi_destination",
+    "child_under_2"
+  ],
+  "rule_overrides": {
+    "Saudi-Arabia": {
+      "extra_questions": [
+        "hajj_umrah"
+      ],
+      "force_consider": [
+        "Men ACWY"
+      ]
+    },
+    "Afghanistan": {
+      "alerts": [
+        "polio_exit_requirement"
+      ]
+    },
+    "Pakistan": {
+      "alerts": [
+        "polio_exit_requirement"
+      ]
+    }
+  }
+}

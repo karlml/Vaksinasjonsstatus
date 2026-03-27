@@ -1,0 +1,231 @@
+{
+  "metadata": {
+    "title": "Vaksinasjonsstatus Demo",
+    "description": "Demo for vanlige vaksiner, reisevaksiner og SYSVAK-emulator."
+  },
+  "nav": {
+    "main": "Hovednavigasjon",
+    "vaccines": "Vaksiner",
+    "travel_vaccines": "Reisevaksiner",
+    "other_vaccines": "Andre Vaksiner",
+    "admin": "Admin",
+    "doctor_review": "Legevurdering",
+    "vaccine_data": "Vaksinedata",
+    "engine": "Motor",
+    "white_label": "White-label",
+    "sysvak": "SYSVAK"
+  },
+  "locale_switcher": {
+    "label": "Språk"
+  },
+  "vaccines": {
+    "eyebrow": "Vaksiner",
+    "title": "Hva trenger du hjelp med?",
+    "travel": {
+      "title": "Reisevaksiner",
+      "description": "Få anbefalte vaksiner basert på reisemål, helsestatus og tidligere vaksinasjoner."
+    },
+    "other": {
+      "title": "Andre Vaksiner",
+      "description": "Oversikt og rådgivning for øvrige vaksiner som ikke er reiserelaterte."
+    }
+  },
+  "other_vaccines": {
+    "title": "Andre Vaksiner"
+  },
+  "wizard": {
+    "steps": {
+      "destinations": "Destinasjoner",
+      "travel_details": "Reisedetaljer",
+      "health_declaration": "Helseerklæring",
+      "recommendation_preview": "Foreløpig anbefaling",
+      "recommendation": "Anbefaling",
+      "departure_date": "Avreisedato",
+      "book_appointment": "Bestill time"
+    },
+    "step_status": {
+      "done": "Ferdig",
+      "active": "Aktiv",
+      "next": "Neste steg"
+    },
+    "of": "av",
+    "destinations": {
+      "subtitle": "Velg opptil seks land og angi reiselengde per opphold.",
+      "country_label": "Land {index}",
+      "duration_label": "Reiselengde",
+      "duration_under_1_week": "Under 1 uke",
+      "duration_1_4_weeks": "1–4 uker",
+      "duration_4_8_weeks": "4–8 uker",
+      "duration_over_8_weeks": "Over 8 uker",
+      "add_destination": "Legg til destinasjon",
+      "search_label": "Hvor reiser du?",
+      "search_placeholder": "Søk etter et land (f.eks. Thailand)",
+      "popular": "Populære destinasjoner",
+      "stop": "Stopp {index}"
+    },
+    "travel_details": {
+      "subtitle": "Fang opp forholdene FHI bruker for å skille anbefales og vurderes.",
+      "main_activity": "Hovedaktivitet",
+      "travel_month": "Reisemåned",
+      "area_environment": "Område og miljø",
+      "stay_with_locals": "Opphold hos lokale",
+      "basic_conditions": "Enkle sanitære forhold",
+      "activity_placeholder": "Festival, speiderleir, strandferie, langtur..."
+    },
+    "trip_types": {
+      "tourist": "Turist",
+      "business": "Næringsliv",
+      "stay_with_locals": "Bo hos lokale"
+    },
+    "activities": {
+      "backpacking": "Ryggsekktur",
+      "forest_hiking": "Skogsvandring",
+      "animal_contact": "Dyrekontakt",
+      "healthcare_work": "Helsearbeid",
+      "humanitarian_work": "Humanitært arbeid",
+      "student_exchange": "Studentutveksling",
+      "festival": "Festival",
+      "sailing": "Seiling",
+      "sexual_risk": "Seksuell risiko"
+    },
+    "family": {
+      "subtitle": "Velg hovedpasient og legg til barn eller andre avhengige med fiktivt personnummer.",
+      "main_patient": "Hovedpasient",
+      "select_patient": "Velg pasient",
+      "select_patient_hint": "Velg en fiktiv pasient for å aktivere familievisning.",
+      "selected_members_title": "Valgte familiemedlemmer",
+      "selected_members_subtitle": "Disse hentes med i SYSVAK-oppslaget og får egne anbefalinger."
+    },
+    "health": {
+      "subtitle": "Svar som kan trigge legevurdering eller kontraindikasjoner.",
+      "pregnant": "Gravid",
+      "breastfeeding": "Ammende",
+      "fever_infection": "Feber eller infeksjon",
+      "bleeding_condition": "Blødningsforstyrrelse",
+      "serious_allergy": "Alvorlig allergisk reaksjon",
+      "vaccine_egg_allergy": "Allergi mot vaksiner eller egg",
+      "immunosuppressive": "Immundempende medisiner",
+      "allergy_details": "Detaljer om alvorlig allergi",
+      "other_info": "Andre relevante opplysninger"
+    },
+    "departure": {
+      "subtitle": "Brukes for vaksineringstidslinje og foreslå booking.",
+      "departure_date": "Avreisedato",
+      "malaria_medication": "Ønsker forebyggende malaria-medisin?",
+      "yes": "Ja",
+      "no": "Nei"
+    },
+    "recommendation": {
+      "subtitle": "Motoren kombinerer FHI-kategorier, aktiviteter, opphold og SYSVAK-emulator.",
+      "pre_login_subtitle": "Basert på reisemål og helseopplysninger — uten din vaksinasjonshistorikk.",
+      "post_login_subtitle": "Inkluderer SYSVAK-oppslag og din personlige vaksinasjonshistorikk.",
+      "flagged_alert": "Saken går til legevurdering",
+      "can_proceed": "Kan gå videre til booking",
+      "weeks": "uker",
+      "recommended_title": "Anbefales",
+      "consider_title": "Vurderes",
+      "already_covered_title": "Allerede dekket",
+      "alerts_title": "Varsler",
+      "run_engine_hint": "Kjør motoren fra forrige steg for å se anbefalingene.",
+      "loading_hint": "Beregner foreløpige anbefalinger..."
+    },
+    "bankid": {
+      "title": "Logg inn med BankID",
+      "subtitle": "Logg inn for å se hva du allerede er dekket mot, basert på vaksinasjonshistorikken din i SYSVAK.",
+      "select_user": "Velg bruker (mock)",
+      "select_user_placeholder": "Velg en bruker...",
+      "signed_in_as": "Innlogget som",
+      "add_family_title": "Legg til reisefølge",
+      "add_family_subtitle": "Velg familiemedlemmer som reiser med."
+    },
+    "booking": {
+      "subtitle": "En enkel mock bookingflyt for demoen.",
+      "select_pharmacy": "Velg apotek",
+      "available_times": "Ledige tider",
+      "select_time": "Velg tidspunkt",
+      "confirmation_title": "Bekreftelse",
+      "confirmation_subtitle": "Denne mocken viser hvordan bestillingen kan avsluttes i samme flyt."
+    },
+    "navigation": {
+      "back": "Tilbake",
+      "calculating": "Beregner...",
+      "run_engine": "Kjør motor",
+      "check_missing": "Sjekk hva som mangler",
+      "next_step": "Neste steg",
+      "finish": "Ferdig"
+    }
+  },
+  "doctor_review": {
+    "title": "Legevurdering",
+    "subtitle": "En enkel kø over saker som krever medisinsk avklaring i demoen.",
+    "empty": "Ingen saker venter på legevurdering.",
+    "badge": "Legevurdering",
+    "weeks": "uker",
+    "see_details": "Se detaljer",
+    "set_as": "Sett som {status}"
+  },
+  "vaccine_data": {
+    "search_placeholder": "Søk land…",
+    "search_hint": "Søk etter et land for å redigere vaksinedataene.",
+    "recommended_all": "Anbefalt for alle",
+    "recommended_many": "Anbefalt for mange",
+    "individual_risk": "Individuell risiko",
+    "malaria": "Malaria",
+    "special_requirements": "Spesielle krav",
+    "save_changes": "Lagre endringer",
+    "delete_country": "Slett land",
+    "saved": "Lagret"
+  },
+  "engine": {
+    "loading": "Laster motorregler...",
+    "title": "Reisevaksinemotor",
+    "subtitle": "Juster regler, flagg og mapping uten å endre kode.",
+    "offers_yellow_fever": "Tilbyr gulfebervaksine: {value}",
+    "yes": "Ja",
+    "no": "Nei",
+    "thresholds_title": "Terskler",
+    "activity_mapping_title": "Aktivitetsmapping",
+    "activity_mapping_subtitle": "Hvilke fagtriggere aktiveres av valgene i skjemaet.",
+    "sysvak_mapping_title": "SYSVAK mapping",
+    "fhi_vaccine": "FHI-vaksine",
+    "sysvak_codes": "SYSVAK-koder",
+    "duration": "Varighet",
+    "years": "år",
+    "save_rules": "Lagre motorregler",
+    "saved": "Lagret"
+  },
+  "white_label": {
+    "loading": "Laster temaer...",
+    "title": "White-label studio",
+    "subtitle": "Samme produkt, ny logo og ny tone på sekunder.",
+    "active_theme": "Aktivt tema",
+    "design_guideline": "Design guideline",
+    "design_tokens": "Design tokens",
+    "primary_color": "Primary",
+    "accent_lime": "Accent lime",
+    "heading_font": "Heading font",
+    "logo_svg_path": "Logo SVG path",
+    "save_activate": "Lagre og aktiver",
+    "export_css": "Eksporter CSS",
+    "live_preview_title": "Live preview",
+    "live_preview_subtitle": "Sanntidsforhåndsvisning av header, kort og CTA.",
+    "preview_description": "Bytt farger, typografi og assets i admin og vis produktets skalerbarhet på ett minutt.",
+    "primary_button": "Primærknapp",
+    "secondary_button": "Sekundærknapp",
+    "saved": "Lagret"
+  },
+  "sysvak": {
+    "title": "SYSVAK-emulator",
+    "subtitle": "Søk på fiktive personer og vis vaksinehistorikken som motoren bruker.",
+    "search_placeholder": "Søk navn eller personnummer",
+    "select_person": "Velg person",
+    "coverage_subtitle": "Historiske og nyere koder kan begge brukes i dekningsanalysen.",
+    "date": "Dato",
+    "sysvak_code": "SYSVAK-kode",
+    "preparation": "Preparat",
+    "dose": "Dose",
+    "registered_by": "Registrert av",
+    "batch": "Batch",
+    "select_patient_hint": "Velg en pasient for å se historikken."
+  }
+}

@@ -1,0 +1,5125 @@
+[
+  {
+    "id": "4a39fe91-cc1b-4378-987f-f97ed56e4e8e",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 6
+      },
+      {
+        "country": "Ceuta og Melilla",
+        "durationWeeks": 0
+      },
+      {
+        "country": "Republikken Kongo",
+        "durationWeeks": 3
+      },
+      {
+        "country": "Algerie",
+        "durationWeeks": 3
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 6
+        },
+        {
+          "country": "Ceuta og Melilla",
+          "durationWeeks": 0
+        },
+        {
+          "country": "Republikken Kongo",
+          "durationWeeks": 3
+        },
+        {
+          "country": "Algerie",
+          "durationWeeks": 3
+        }
+      ],
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "12 vaccines recommended, 13 considered and 0 already covered.",
+        "doctorReviewRequired": true,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 6
+              },
+              {
+                "country": "Ceuta og Melilla",
+                "durationWeeks": 0
+              },
+              {
+                "country": "Republikken Kongo",
+                "durationWeeks": 3
+              },
+              {
+                "country": "Algerie",
+                "durationWeeks": 3
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Algerie.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Algerie.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep A ( Hepatitt A-vaksine )",
+                "reason": "Recommended for many travellers to Algerie.",
+                "status": "anbefales"
+              },
+              {
+                "id": "G",
+                "label": "G ( Gulfebervaksine )",
+                "reason": "Basic protection recommended for Republikken Kongo.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Rab",
+                "label": "Rab ( Rabiesvaksine )",
+                "reason": "Recommended for many travellers to Algerie.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyf ( Tyfoidvaksine )",
+                "reason": "Typhoid strengthened by longer stays or basic conditions.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Algerie. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Algerie. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Hep A",
+                "label": "Hepatitt A",
+                "reason": "Recommended for many travellers to Algerie. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Basic protection recommended for Republikken Kongo. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Rab",
+                "label": "Rabies",
+                "reason": "Recommended for many travellers to Algerie. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyfoid",
+                "reason": "Typhoid strengthened by longer stays or basic conditions. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Rab",
+                "label": "Rab ( Rabiesvaksine )",
+                "reason": "Rabies considered for more limited risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyf ( Tyfoidvaksine )",
+                "reason": "Typhoid considered for shorter stays.",
+                "status": "vurderes"
+              },
+              {
+                "id": "BCG",
+                "label": "BCG ( Vaksine mot tuberkulose )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "KOL",
+                "label": "KOL ( Koleravaksine )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "G ( Gulfebervaksine )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "KOL",
+                "label": "Kolera",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [
+              "Republikken Kongo: Hele landet: Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka.",
+              "Algerie: WHO erklærte Algerie for malariafritt i 2019."
+            ],
+            "alerts": [
+              "Ceuta og Melilla: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden. Gulfebersertifikat Vi har blitt oppmerksom på at flere land har innført krav om gulfebersertifikat siden WHOs siste oppdatering i 2022. Det betyr at dette landet kan ha innført krav om gulfebersertifikat ved innreise for alle reisende. Vi oppfordrer derfor reisende, helsepersonell og vaksinatører til å sjekke gjeldende innreisekrav hos lokale helsemyndigheter. Gulfebervaksine bør settes på vaksinasjonssted som også utsteder gulfebersertifikat. Dette gjøres for eksempel hos noen leger, reiseklinikker eller vaksinasjonskontor. Gulfebervaksine og gulfebersertifikat",
+              "Republikken Kongo: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+              "Algerie: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+              "Algerie: Poliovaksinering: Ved opphold i landet i over 4 uker er det krav om poliovaksine for alle (uansett alder) før utreise. Den reisende må sørge for å ha tatt poliovaksine mellom 4 uker og 12 måneder før de forlater landet."
+            ],
+            "doctorReviewFlags": [
+              "complex_multi_destination"
+            ]
+          }
+        ]
+      },
+      "flaggedReasons": [
+        "complex_multi_destination"
+      ]
+    },
+    "recommendations": {
+      "summary": "12 vaccines recommended, 13 considered and 0 already covered.",
+      "doctorReviewRequired": true,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 6
+            },
+            {
+              "country": "Ceuta og Melilla",
+              "durationWeeks": 0
+            },
+            {
+              "country": "Republikken Kongo",
+              "durationWeeks": 3
+            },
+            {
+              "country": "Algerie",
+              "durationWeeks": 3
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Algerie.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Algerie.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep A ( Hepatitt A-vaksine )",
+              "reason": "Recommended for many travellers to Algerie.",
+              "status": "anbefales"
+            },
+            {
+              "id": "G",
+              "label": "G ( Gulfebervaksine )",
+              "reason": "Basic protection recommended for Republikken Kongo.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Rab",
+              "label": "Rab ( Rabiesvaksine )",
+              "reason": "Recommended for many travellers to Algerie.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyf ( Tyfoidvaksine )",
+              "reason": "Typhoid strengthened by longer stays or basic conditions.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Algerie. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Algerie. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Hep A",
+              "label": "Hepatitt A",
+              "reason": "Recommended for many travellers to Algerie. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Basic protection recommended for Republikken Kongo. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Rab",
+              "label": "Rabies",
+              "reason": "Recommended for many travellers to Algerie. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyfoid",
+              "reason": "Typhoid strengthened by longer stays or basic conditions. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Rab",
+              "label": "Rab ( Rabiesvaksine )",
+              "reason": "Rabies considered for more limited risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyf ( Tyfoidvaksine )",
+              "reason": "Typhoid considered for shorter stays.",
+              "status": "vurderes"
+            },
+            {
+              "id": "BCG",
+              "label": "BCG ( Vaksine mot tuberkulose )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "KOL",
+              "label": "KOL ( Koleravaksine )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "G ( Gulfebervaksine )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "KOL",
+              "label": "Kolera",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [
+            "Republikken Kongo: Hele landet: Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka.",
+            "Algerie: WHO erklærte Algerie for malariafritt i 2019."
+          ],
+          "alerts": [
+            "Ceuta og Melilla: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden. Gulfebersertifikat Vi har blitt oppmerksom på at flere land har innført krav om gulfebersertifikat siden WHOs siste oppdatering i 2022. Det betyr at dette landet kan ha innført krav om gulfebersertifikat ved innreise for alle reisende. Vi oppfordrer derfor reisende, helsepersonell og vaksinatører til å sjekke gjeldende innreisekrav hos lokale helsemyndigheter. Gulfebervaksine bør settes på vaksinasjonssted som også utsteder gulfebersertifikat. Dette gjøres for eksempel hos noen leger, reiseklinikker eller vaksinasjonskontor. Gulfebervaksine og gulfebersertifikat",
+            "Republikken Kongo: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+            "Algerie: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+            "Algerie: Poliovaksinering: Ved opphold i landet i over 4 uker er det krav om poliovaksine for alle (uansett alder) før utreise. Den reisende må sørge for å ha tatt poliovaksine mellom 4 uker og 12 måneder før de forlater landet."
+          ],
+          "doctorReviewFlags": [
+            "complex_multi_destination"
+          ]
+        }
+      ]
+    },
+    "status": "doctor_review",
+    "flaggedReasons": [
+      "complex_multi_destination"
+    ],
+    "createdAt": "2026-03-27T11:41:49.556Z"
+  },
+  {
+    "id": "e722cf8c-0542-4c79-bd0a-75c7c59c2dc4",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 3
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 3
+        }
+      ],
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+        "doctorReviewRequired": false,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 3
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [],
+            "alerts": [],
+            "doctorReviewFlags": []
+          }
+        ]
+      },
+      "flaggedReasons": []
+    },
+    "recommendations": {
+      "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+      "doctorReviewRequired": false,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 3
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [],
+          "alerts": [],
+          "doctorReviewFlags": []
+        }
+      ]
+    },
+    "status": "submitted",
+    "flaggedReasons": [],
+    "createdAt": "2026-03-27T11:40:53.900Z"
+  },
+  {
+    "id": "1a62b011-8f81-4e92-8dec-2c941db95f9c",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 3
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 3
+        }
+      ],
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+        "doctorReviewRequired": false,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 3
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [],
+            "alerts": [],
+            "doctorReviewFlags": []
+          }
+        ]
+      },
+      "flaggedReasons": []
+    },
+    "recommendations": {
+      "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+      "doctorReviewRequired": false,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 3
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [],
+          "alerts": [],
+          "doctorReviewFlags": []
+        }
+      ]
+    },
+    "status": "submitted",
+    "flaggedReasons": [],
+    "createdAt": "2026-03-27T10:50:56.312Z"
+  },
+  {
+    "id": "6acd77e8-79db-4266-b91b-7f8ba6831bd4",
+    "patientNin": "15097912345",
+    "patientName": "Ingrid Solheim",
+    "familyMembers": [
+      "15097912345"
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 5
+      },
+      {
+        "country": "Thailand",
+        "durationWeeks": 2
+      },
+      {
+        "country": "Peru",
+        "durationWeeks": 1
+      },
+      {
+        "country": "Botswana",
+        "durationWeeks": 2
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "15097912345",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 5
+        },
+        {
+          "country": "Thailand",
+          "durationWeeks": 2
+        },
+        {
+          "country": "Peru",
+          "durationWeeks": 1
+        },
+        {
+          "country": "Botswana",
+          "durationWeeks": 2
+        }
+      ],
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ingrid Solheim",
+      "recommendations": {
+        "summary": "6 vaccines recommended, 11 considered and 4 already covered.",
+        "doctorReviewRequired": true,
+        "details": [
+          {
+            "patientNin": "15097912345",
+            "patientName": "Ingrid Solheim",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 5
+              },
+              {
+                "country": "Thailand",
+                "durationWeeks": 2
+              },
+              {
+                "country": "Peru",
+                "durationWeeks": 1
+              },
+              {
+                "country": "Botswana",
+                "durationWeeks": 2
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Botswana.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Botswana.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep A ( Hepatitt A-vaksine )",
+                "reason": "Recommended for many travellers to Botswana.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Rab",
+                "label": "Rab ( Rabiesvaksine )",
+                "reason": "Recommended for many travellers to Botswana.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Botswana. Has 9 dose(s), but needs update based on duration or dose count.",
+                "status": "booster"
+              },
+              {
+                "id": "Rab",
+                "label": "Rabies",
+                "reason": "Recommended for many travellers to Botswana. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "BCG",
+                "label": "BCG ( Vaksine mot tuberkulose )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "G ( Gulfebervaksine )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Jap",
+                "label": "Jap ( Japansk encefalittvaksine )",
+                "reason": "Japanese encephalitis considered for limited exposure.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyf ( Tyfoidvaksine )",
+                "reason": "Typhoid considered for shorter stays.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Jap",
+                "label": "Japansk encefalitt",
+                "reason": "Japanese encephalitis considered for limited exposure. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Covered via 2 registered dose(s), last 1992-01-30.",
+                "status": "protected"
+              },
+              {
+                "id": "Hep A",
+                "label": "Hepatitt A",
+                "reason": "Covered via 2 registered dose(s), last 2024-11-11.",
+                "status": "protected"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Covered via 1 registered dose(s), last 2018-02-07.",
+                "status": "protected"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyfoid",
+                "reason": "Covered via 1 registered dose(s), last 2023-03-27.",
+                "status": "protected"
+              }
+            ],
+            "malaria": [
+              "Thailand: Grenseområder til Myanmar og Kambodsja: Myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Byer og turiststeder som Bangkok, Chiangmai, Pattaya, Phuket og Koh Samui: ingen malariarisiko. Resten av landet: myggstikkprofylakse. Kart over malariaanbefalinger i Thailand (travelhealthpro.org.uk)",
+              "Peru: Amazonas-området ved grensen mot Brasil og Colombia (Loreto-distriktet): Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Resten av landet: myggstikkprofylakse.",
+              "Botswana: Nordlige distrikter av landet (Boteti, Bobirwa, Chobe, Ngamiland, Okavango og Tutume distrikter), november-juni: Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Legemiddelprofylakse anbefales hele året i Okavango-deltaet. Resten av landet hele året og overnevnte distrikter juli-oktober: Myggstikkprofylakse."
+            ],
+            "alerts": [
+              "Thailand: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+              "Peru: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden. Gulfebersertifikat Vi har blitt oppmerksom på at flere land har innført krav om gulfebersertifikat siden WHOs siste oppdatering i 2022. Det betyr at dette landet kan ha innført krav om gulfebersertifikat ved innreise for alle reisende. Vi oppfordrer derfor reisende, helsepersonell og vaksinatører til å sjekke gjeldende innreisekrav hos lokale helsemyndigheter. Gulfebervaksine bør settes på vaksinasjonssted som også utsteder gulfebersertifikat. Dette gjøres for eksempel hos noen leger, reiseklinikker eller vaksinasjonskontor. Gulfebervaksine og gulfebersertifikat",
+              "Botswana: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden."
+            ],
+            "doctorReviewFlags": [
+              "complex_multi_destination"
+            ]
+          }
+        ]
+      },
+      "flaggedReasons": [
+        "complex_multi_destination"
+      ]
+    },
+    "recommendations": {
+      "summary": "6 vaccines recommended, 11 considered and 4 already covered.",
+      "doctorReviewRequired": true,
+      "details": [
+        {
+          "patientNin": "15097912345",
+          "patientName": "Ingrid Solheim",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 5
+            },
+            {
+              "country": "Thailand",
+              "durationWeeks": 2
+            },
+            {
+              "country": "Peru",
+              "durationWeeks": 1
+            },
+            {
+              "country": "Botswana",
+              "durationWeeks": 2
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Botswana.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Botswana.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep A ( Hepatitt A-vaksine )",
+              "reason": "Recommended for many travellers to Botswana.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Rab",
+              "label": "Rab ( Rabiesvaksine )",
+              "reason": "Recommended for many travellers to Botswana.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Botswana. Has 9 dose(s), but needs update based on duration or dose count.",
+              "status": "booster"
+            },
+            {
+              "id": "Rab",
+              "label": "Rabies",
+              "reason": "Recommended for many travellers to Botswana. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "BCG",
+              "label": "BCG ( Vaksine mot tuberkulose )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "G ( Gulfebervaksine )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Jap",
+              "label": "Jap ( Japansk encefalittvaksine )",
+              "reason": "Japanese encephalitis considered for limited exposure.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyf ( Tyfoidvaksine )",
+              "reason": "Typhoid considered for shorter stays.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Jap",
+              "label": "Japansk encefalitt",
+              "reason": "Japanese encephalitis considered for limited exposure. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Covered via 2 registered dose(s), last 1992-01-30.",
+              "status": "protected"
+            },
+            {
+              "id": "Hep A",
+              "label": "Hepatitt A",
+              "reason": "Covered via 2 registered dose(s), last 2024-11-11.",
+              "status": "protected"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Covered via 1 registered dose(s), last 2018-02-07.",
+              "status": "protected"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyfoid",
+              "reason": "Covered via 1 registered dose(s), last 2023-03-27.",
+              "status": "protected"
+            }
+          ],
+          "malaria": [
+            "Thailand: Grenseområder til Myanmar og Kambodsja: Myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Byer og turiststeder som Bangkok, Chiangmai, Pattaya, Phuket og Koh Samui: ingen malariarisiko. Resten av landet: myggstikkprofylakse. Kart over malariaanbefalinger i Thailand (travelhealthpro.org.uk)",
+            "Peru: Amazonas-området ved grensen mot Brasil og Colombia (Loreto-distriktet): Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Resten av landet: myggstikkprofylakse.",
+            "Botswana: Nordlige distrikter av landet (Boteti, Bobirwa, Chobe, Ngamiland, Okavango og Tutume distrikter), november-juni: Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Legemiddelprofylakse anbefales hele året i Okavango-deltaet. Resten av landet hele året og overnevnte distrikter juli-oktober: Myggstikkprofylakse."
+          ],
+          "alerts": [
+            "Thailand: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+            "Peru: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden. Gulfebersertifikat Vi har blitt oppmerksom på at flere land har innført krav om gulfebersertifikat siden WHOs siste oppdatering i 2022. Det betyr at dette landet kan ha innført krav om gulfebersertifikat ved innreise for alle reisende. Vi oppfordrer derfor reisende, helsepersonell og vaksinatører til å sjekke gjeldende innreisekrav hos lokale helsemyndigheter. Gulfebervaksine bør settes på vaksinasjonssted som også utsteder gulfebersertifikat. Dette gjøres for eksempel hos noen leger, reiseklinikker eller vaksinasjonskontor. Gulfebervaksine og gulfebersertifikat",
+            "Botswana: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden."
+          ],
+          "doctorReviewFlags": [
+            "complex_multi_destination"
+          ]
+        }
+      ]
+    },
+    "status": "doctor_review",
+    "flaggedReasons": [
+      "complex_multi_destination"
+    ],
+    "createdAt": "2026-03-27T10:34:32.516Z"
+  },
+  {
+    "id": "679b461d-941e-428a-b4f6-6022047ee3bd",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 5
+      },
+      {
+        "country": "Thailand",
+        "durationWeeks": 2
+      },
+      {
+        "country": "Peru",
+        "durationWeeks": 1
+      },
+      {
+        "country": "Botswana",
+        "durationWeeks": 2
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 5
+        },
+        {
+          "country": "Thailand",
+          "durationWeeks": 2
+        },
+        {
+          "country": "Peru",
+          "durationWeeks": 1
+        },
+        {
+          "country": "Botswana",
+          "durationWeeks": 2
+        }
+      ],
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "8 vaccines recommended, 13 considered and 0 already covered.",
+        "doctorReviewRequired": true,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 5
+              },
+              {
+                "country": "Thailand",
+                "durationWeeks": 2
+              },
+              {
+                "country": "Peru",
+                "durationWeeks": 1
+              },
+              {
+                "country": "Botswana",
+                "durationWeeks": 2
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Botswana.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Botswana.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep A ( Hepatitt A-vaksine )",
+                "reason": "Recommended for many travellers to Botswana.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Rab",
+                "label": "Rab ( Rabiesvaksine )",
+                "reason": "Recommended for many travellers to Botswana.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Botswana. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Botswana. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Hep A",
+                "label": "Hepatitt A",
+                "reason": "Recommended for many travellers to Botswana. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Rab",
+                "label": "Rabies",
+                "reason": "Recommended for many travellers to Botswana. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "BCG",
+                "label": "BCG ( Vaksine mot tuberkulose )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "G ( Gulfebervaksine )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Jap",
+                "label": "Jap ( Japansk encefalittvaksine )",
+                "reason": "Japanese encephalitis considered for limited exposure.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyf ( Tyfoidvaksine )",
+                "reason": "Typhoid considered for shorter stays.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Jap",
+                "label": "Japansk encefalitt",
+                "reason": "Japanese encephalitis considered for limited exposure. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyfoid",
+                "reason": "Typhoid considered for shorter stays. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [
+              "Thailand: Grenseområder til Myanmar og Kambodsja: Myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Byer og turiststeder som Bangkok, Chiangmai, Pattaya, Phuket og Koh Samui: ingen malariarisiko. Resten av landet: myggstikkprofylakse. Kart over malariaanbefalinger i Thailand (travelhealthpro.org.uk)",
+              "Peru: Amazonas-området ved grensen mot Brasil og Colombia (Loreto-distriktet): Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Resten av landet: myggstikkprofylakse.",
+              "Botswana: Nordlige distrikter av landet (Boteti, Bobirwa, Chobe, Ngamiland, Okavango og Tutume distrikter), november-juni: Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Legemiddelprofylakse anbefales hele året i Okavango-deltaet. Resten av landet hele året og overnevnte distrikter juli-oktober: Myggstikkprofylakse."
+            ],
+            "alerts": [
+              "Thailand: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+              "Peru: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden. Gulfebersertifikat Vi har blitt oppmerksom på at flere land har innført krav om gulfebersertifikat siden WHOs siste oppdatering i 2022. Det betyr at dette landet kan ha innført krav om gulfebersertifikat ved innreise for alle reisende. Vi oppfordrer derfor reisende, helsepersonell og vaksinatører til å sjekke gjeldende innreisekrav hos lokale helsemyndigheter. Gulfebervaksine bør settes på vaksinasjonssted som også utsteder gulfebersertifikat. Dette gjøres for eksempel hos noen leger, reiseklinikker eller vaksinasjonskontor. Gulfebervaksine og gulfebersertifikat",
+              "Botswana: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden."
+            ],
+            "doctorReviewFlags": [
+              "complex_multi_destination"
+            ]
+          }
+        ]
+      },
+      "flaggedReasons": [
+        "complex_multi_destination"
+      ]
+    },
+    "recommendations": {
+      "summary": "8 vaccines recommended, 13 considered and 0 already covered.",
+      "doctorReviewRequired": true,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 5
+            },
+            {
+              "country": "Thailand",
+              "durationWeeks": 2
+            },
+            {
+              "country": "Peru",
+              "durationWeeks": 1
+            },
+            {
+              "country": "Botswana",
+              "durationWeeks": 2
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Botswana.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Botswana.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep A ( Hepatitt A-vaksine )",
+              "reason": "Recommended for many travellers to Botswana.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Rab",
+              "label": "Rab ( Rabiesvaksine )",
+              "reason": "Recommended for many travellers to Botswana.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Botswana. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Botswana. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Hep A",
+              "label": "Hepatitt A",
+              "reason": "Recommended for many travellers to Botswana. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Rab",
+              "label": "Rabies",
+              "reason": "Recommended for many travellers to Botswana. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "BCG",
+              "label": "BCG ( Vaksine mot tuberkulose )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "G ( Gulfebervaksine )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Jap",
+              "label": "Jap ( Japansk encefalittvaksine )",
+              "reason": "Japanese encephalitis considered for limited exposure.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyf ( Tyfoidvaksine )",
+              "reason": "Typhoid considered for shorter stays.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Jap",
+              "label": "Japansk encefalitt",
+              "reason": "Japanese encephalitis considered for limited exposure. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyfoid",
+              "reason": "Typhoid considered for shorter stays. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [
+            "Thailand: Grenseområder til Myanmar og Kambodsja: Myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Byer og turiststeder som Bangkok, Chiangmai, Pattaya, Phuket og Koh Samui: ingen malariarisiko. Resten av landet: myggstikkprofylakse. Kart over malariaanbefalinger i Thailand (travelhealthpro.org.uk)",
+            "Peru: Amazonas-området ved grensen mot Brasil og Colombia (Loreto-distriktet): Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Resten av landet: myggstikkprofylakse.",
+            "Botswana: Nordlige distrikter av landet (Boteti, Bobirwa, Chobe, Ngamiland, Okavango og Tutume distrikter), november-juni: Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Legemiddelprofylakse anbefales hele året i Okavango-deltaet. Resten av landet hele året og overnevnte distrikter juli-oktober: Myggstikkprofylakse."
+          ],
+          "alerts": [
+            "Thailand: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+            "Peru: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden. Gulfebersertifikat Vi har blitt oppmerksom på at flere land har innført krav om gulfebersertifikat siden WHOs siste oppdatering i 2022. Det betyr at dette landet kan ha innført krav om gulfebersertifikat ved innreise for alle reisende. Vi oppfordrer derfor reisende, helsepersonell og vaksinatører til å sjekke gjeldende innreisekrav hos lokale helsemyndigheter. Gulfebervaksine bør settes på vaksinasjonssted som også utsteder gulfebersertifikat. Dette gjøres for eksempel hos noen leger, reiseklinikker eller vaksinasjonskontor. Gulfebervaksine og gulfebersertifikat",
+            "Botswana: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden."
+          ],
+          "doctorReviewFlags": [
+            "complex_multi_destination"
+          ]
+        }
+      ]
+    },
+    "status": "doctor_review",
+    "flaggedReasons": [
+      "complex_multi_destination"
+    ],
+    "createdAt": "2026-03-27T10:33:53.556Z"
+  },
+  {
+    "id": "54813255-d190-43ae-8279-86547b2091d0",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 5
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 5
+        }
+      ],
+      "tripType": "stay_with_locals",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "6 vaccines recommended, 6 considered and 0 already covered.",
+        "doctorReviewRequired": false,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 5
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B strengthened by exposure and longer stays.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitis B strengthened by exposure and longer stays. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [],
+            "alerts": [],
+            "doctorReviewFlags": []
+          }
+        ]
+      },
+      "flaggedReasons": []
+    },
+    "recommendations": {
+      "summary": "6 vaccines recommended, 6 considered and 0 already covered.",
+      "doctorReviewRequired": false,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 5
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B strengthened by exposure and longer stays.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitis B strengthened by exposure and longer stays. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [],
+          "alerts": [],
+          "doctorReviewFlags": []
+        }
+      ]
+    },
+    "status": "submitted",
+    "flaggedReasons": [],
+    "createdAt": "2026-03-27T10:32:13.560Z"
+  },
+  {
+    "id": "f4ad2bb8-c5b2-4876-be48-ba3ecb138531",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 5
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 5
+        }
+      ],
+      "tripType": "stay_with_locals",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "6 vaccines recommended, 6 considered and 0 already covered.",
+        "doctorReviewRequired": false,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 5
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B strengthened by exposure and longer stays.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitis B strengthened by exposure and longer stays. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [],
+            "alerts": [],
+            "doctorReviewFlags": []
+          }
+        ]
+      },
+      "flaggedReasons": []
+    },
+    "recommendations": {
+      "summary": "6 vaccines recommended, 6 considered and 0 already covered.",
+      "doctorReviewRequired": false,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 5
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B strengthened by exposure and longer stays.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitis B strengthened by exposure and longer stays. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [],
+          "alerts": [],
+          "doctorReviewFlags": []
+        }
+      ]
+    },
+    "status": "submitted",
+    "flaggedReasons": [],
+    "createdAt": "2026-03-27T10:31:59.369Z"
+  },
+  {
+    "id": "749f3496-7c8a-42ef-8b69-5a98e4d95dbb",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 3
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 3
+        }
+      ],
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+        "doctorReviewRequired": false,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 3
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [],
+            "alerts": [],
+            "doctorReviewFlags": []
+          }
+        ]
+      },
+      "flaggedReasons": []
+    },
+    "recommendations": {
+      "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+      "doctorReviewRequired": false,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 3
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [],
+          "alerts": [],
+          "doctorReviewFlags": []
+        }
+      ]
+    },
+    "status": "submitted",
+    "flaggedReasons": [],
+    "createdAt": "2026-03-27T10:31:01.511Z"
+  },
+  {
+    "id": "cd93fd69-e7e1-4f8e-8b27-f76dc7e8d03c",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Tsjekkia",
+        "durationWeeks": 26
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Tsjekkia",
+          "durationWeeks": 26
+        }
+      ],
+      "tripType": "business",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": true,
+      "breastfeeding": false,
+      "seriousAllergy": true,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": true,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "6 vaccines recommended, 7 considered and 0 already covered.",
+        "doctorReviewRequired": true,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Tsjekkia",
+                "durationWeeks": 26
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Tsjekkia.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Tsjekkia.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B strengthened by exposure and longer stays.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Tsjekkia. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Tsjekkia. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitis B strengthened by exposure and longer stays. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Hep",
+                "label": "Hep A ( Hepatitt A-vaksine )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [],
+            "alerts": [
+              "Tsjekkia: Gulfebersertifikat Vi har blitt oppmerksom på at flere land har innført krav om gulfebersertifikat siden WHOs siste oppdatering i 2022. Det betyr at dette landet kan ha innført krav om gulfebersertifikat ved innreise for alle reisende. Vi oppfordrer derfor reisende, helsepersonell og vaksinatører til å sjekke gjeldende innreisekrav hos lokale helsemyndigheter. Gulfebervaksine bør settes på vaksinasjonssted som også utsteder gulfebersertifikat. Dette gjøres for eksempel hos noen leger, reiseklinikker eller vaksinasjonskontor. Gulfebervaksine og gulfebersertifikat"
+            ],
+            "doctorReviewFlags": [
+              "pregnant",
+              "serious_allergy",
+              "vaccine_or_egg_allergy"
+            ]
+          }
+        ]
+      },
+      "flaggedReasons": [
+        "pregnant",
+        "serious_allergy",
+        "vaccine_or_egg_allergy"
+      ]
+    },
+    "recommendations": {
+      "summary": "6 vaccines recommended, 7 considered and 0 already covered.",
+      "doctorReviewRequired": true,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Tsjekkia",
+              "durationWeeks": 26
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Tsjekkia.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Tsjekkia.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B strengthened by exposure and longer stays.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Tsjekkia. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Tsjekkia. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitis B strengthened by exposure and longer stays. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Hep",
+              "label": "Hep A ( Hepatitt A-vaksine )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [],
+          "alerts": [
+            "Tsjekkia: Gulfebersertifikat Vi har blitt oppmerksom på at flere land har innført krav om gulfebersertifikat siden WHOs siste oppdatering i 2022. Det betyr at dette landet kan ha innført krav om gulfebersertifikat ved innreise for alle reisende. Vi oppfordrer derfor reisende, helsepersonell og vaksinatører til å sjekke gjeldende innreisekrav hos lokale helsemyndigheter. Gulfebervaksine bør settes på vaksinasjonssted som også utsteder gulfebersertifikat. Dette gjøres for eksempel hos noen leger, reiseklinikker eller vaksinasjonskontor. Gulfebervaksine og gulfebersertifikat"
+          ],
+          "doctorReviewFlags": [
+            "pregnant",
+            "serious_allergy",
+            "vaccine_or_egg_allergy"
+          ]
+        }
+      ]
+    },
+    "status": "doctor_review",
+    "flaggedReasons": [
+      "pregnant",
+      "serious_allergy",
+      "vaccine_or_egg_allergy"
+    ],
+    "createdAt": "2026-03-27T10:23:19.983Z"
+  },
+  {
+    "id": "cfe85a9f-2781-4490-99ba-c0edc96b42f1",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 1
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 1
+        }
+      ],
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+        "doctorReviewRequired": false,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 1
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [],
+            "alerts": [],
+            "doctorReviewFlags": []
+          }
+        ]
+      },
+      "flaggedReasons": []
+    },
+    "recommendations": {
+      "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+      "doctorReviewRequired": false,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 1
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [],
+          "alerts": [],
+          "doctorReviewFlags": []
+        }
+      ]
+    },
+    "status": "submitted",
+    "flaggedReasons": [],
+    "createdAt": "2026-03-27T10:21:20.195Z"
+  },
+  {
+    "id": "29edbd5e-66a2-4359-a0c3-6ccd85cc1c54",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 1
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 1
+        }
+      ],
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+        "doctorReviewRequired": false,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 1
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [],
+            "alerts": [],
+            "doctorReviewFlags": []
+          }
+        ]
+      },
+      "flaggedReasons": []
+    },
+    "recommendations": {
+      "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+      "doctorReviewRequired": false,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 1
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [],
+          "alerts": [],
+          "doctorReviewFlags": []
+        }
+      ]
+    },
+    "status": "submitted",
+    "flaggedReasons": [],
+    "createdAt": "2026-03-27T10:20:59.275Z"
+  },
+  {
+    "id": "2d3663d3-dc5b-4ae2-9ea9-caec2d7d4b91",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 1
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 1
+        }
+      ],
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+        "doctorReviewRequired": false,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 1
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [],
+            "alerts": [],
+            "doctorReviewFlags": []
+          }
+        ]
+      },
+      "flaggedReasons": []
+    },
+    "recommendations": {
+      "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+      "doctorReviewRequired": false,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 1
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [],
+          "alerts": [],
+          "doctorReviewFlags": []
+        }
+      ]
+    },
+    "status": "submitted",
+    "flaggedReasons": [],
+    "createdAt": "2026-03-27T09:48:09.737Z"
+  },
+  {
+    "id": "e81cad67-1ff1-44e4-85ae-010f225c1327",
+    "patientNin": "",
+    "patientName": "Ukjent pasient",
+    "familyMembers": [
+      ""
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 1
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 1
+        }
+      ],
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "",
+      "additionalInformation": "",
+      "patientName": "Ukjent pasient",
+      "recommendations": {
+        "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+        "doctorReviewRequired": false,
+        "details": [
+          {
+            "patientNin": "",
+            "patientName": "Reisende",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 1
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Basic protection recommended for Sverige.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitis B considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaccine considered based on individual risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningococcal considered for general risk.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE considered if the trip is near urban areas.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [],
+            "alerts": [],
+            "doctorReviewFlags": []
+          }
+        ]
+      },
+      "flaggedReasons": []
+    },
+    "recommendations": {
+      "summary": "4 vaccines recommended, 8 considered and 0 already covered.",
+      "doctorReviewRequired": false,
+      "details": [
+        {
+          "patientNin": "",
+          "patientName": "Reisende",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 1
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Basic protection recommended for Sverige.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Basic protection recommended for Sverige. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitis B considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaccine considered based on individual risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningococcal considered for general risk.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE considered if the trip is near urban areas.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitis B considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaccine considered based on individual risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningococcal considered for general risk. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE considered if the trip is near urban areas. No registered doses in the SYSVAK emulator.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [],
+          "alerts": [],
+          "doctorReviewFlags": []
+        }
+      ]
+    },
+    "status": "submitted",
+    "flaggedReasons": [],
+    "createdAt": "2026-03-27T09:47:27.221Z"
+  },
+  {
+    "id": "1afc7b3d-d263-4888-adaf-bd13229f8335",
+    "patientNin": "04091654321",
+    "patientName": "Ella Solheim",
+    "familyMembers": [
+      "04091654321"
+    ],
+    "destinations": [
+      {
+        "country": "Antigua og Barbuda",
+        "durationWeeks": 10
+      },
+      {
+        "country": "India",
+        "durationWeeks": 6
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "04091654321",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Antigua og Barbuda",
+          "durationWeeks": 10
+        },
+        {
+          "country": "India",
+          "durationWeeks": 6
+        }
+      ],
+      "tripType": "stay_with_locals",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "mainActivity": "",
+      "activities": [
+        "forest_hiking",
+        "backpacking"
+      ],
+      "travelMonth": "",
+      "areaDescription": "",
+      "needsMalariaMedication": false,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "2026-04-05",
+      "additionalInformation": "",
+      "patientName": "Ella Solheim",
+      "recommendations": {
+        "summary": "10 vaksiner anbefales, 8 vurderes og 2 er allerede dekket.",
+        "doctorReviewRequired": true,
+        "details": [
+          {
+            "patientNin": "04091654321",
+            "patientName": "Ella Solheim",
+            "destinations": [
+              {
+                "country": "Antigua og Barbuda",
+                "durationWeeks": 10
+              },
+              {
+                "country": "India",
+                "durationWeeks": 6
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Grunnbeskyttelse anbefalt for India.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Grunnbeskyttelse anbefalt for India.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitt B styrkes av eksponering og lengre opphold.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Rab",
+                "label": "Rab ( Rabiesvaksine )",
+                "reason": "Anbefales for mange reisende til India.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyf ( Tyfoidvaksine )",
+                "reason": "Anbefales for mange reisende til India.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Jap",
+                "label": "Jap ( Japansk encefalittvaksine )",
+                "reason": "Japansk encefalitt trigges av lengre opphold i risikoomrader.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitt B styrkes av eksponering og lengre opphold. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "Rab",
+                "label": "Rabies",
+                "reason": "Anbefales for mange reisende til India. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyfoid",
+                "reason": "Anbefales for mange reisende til India. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "Jap",
+                "label": "Japansk encefalitt",
+                "reason": "Japansk encefalitt trigges av lengre opphold i risikoomrader. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "G",
+                "label": "G ( Gulfebervaksine )",
+                "reason": "Vaksinen vurderes ut fra individuell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaksinen vurderes ut fra individuell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningokokk vurderes ved generell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "BCG",
+                "label": "BCG ( Vaksine mot tuberkulose )",
+                "reason": "Vaksinen vurderes ut fra individuell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "KOL",
+                "label": "KOL ( Koleravaksine )",
+                "reason": "Vaksinen vurderes ut fra individuell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningokokk vurderes ved generell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "KOL",
+                "label": "Kolera",
+                "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              }
+            ],
+            "protected": [
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Dekket via 5 registrerte dose(r), sist 2023-10-02.",
+                "status": "protected"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Dekket via 2 registrerte dose(r), sist 2022-10-03.",
+                "status": "protected"
+              }
+            ],
+            "malaria": [
+              "India: I enkelte områder er det høyere risiko, særlig i \"hilly and tribal areas\". Dette gjelder hovedsakelig deler av østlige og nordlige delstater inkl. områder i Assam, Tripura, Meghalaya og Mizoramog, Chhattisgarh, Jharkhand, Madhya Pradesh, Maharasthra og Odisha. Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Informasjon om India og malaria (travelhealthpro.org)"
+            ],
+            "alerts": [
+              "Antigua og Barbuda: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+              "India: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden."
+            ],
+            "doctorReviewFlags": [
+              "complex_multi_destination"
+            ]
+          }
+        ]
+      },
+      "flaggedReasons": [
+        "complex_multi_destination"
+      ]
+    },
+    "recommendations": {
+      "summary": "10 vaksiner anbefales, 8 vurderes og 2 er allerede dekket.",
+      "doctorReviewRequired": true,
+      "details": [
+        {
+          "patientNin": "04091654321",
+          "patientName": "Ella Solheim",
+          "destinations": [
+            {
+              "country": "Antigua og Barbuda",
+              "durationWeeks": 10
+            },
+            {
+              "country": "India",
+              "durationWeeks": 6
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Grunnbeskyttelse anbefalt for India.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Grunnbeskyttelse anbefalt for India.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitt B styrkes av eksponering og lengre opphold.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Rab",
+              "label": "Rab ( Rabiesvaksine )",
+              "reason": "Anbefales for mange reisende til India.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyf ( Tyfoidvaksine )",
+              "reason": "Anbefales for mange reisende til India.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Jap",
+              "label": "Jap ( Japansk encefalittvaksine )",
+              "reason": "Japansk encefalitt trigges av lengre opphold i risikoomrader.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitt B styrkes av eksponering og lengre opphold. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "Rab",
+              "label": "Rabies",
+              "reason": "Anbefales for mange reisende til India. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyfoid",
+              "reason": "Anbefales for mange reisende til India. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "Jap",
+              "label": "Japansk encefalitt",
+              "reason": "Japansk encefalitt trigges av lengre opphold i risikoomrader. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "G",
+              "label": "G ( Gulfebervaksine )",
+              "reason": "Vaksinen vurderes ut fra individuell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaksinen vurderes ut fra individuell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningokokk vurderes ved generell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "BCG",
+              "label": "BCG ( Vaksine mot tuberkulose )",
+              "reason": "Vaksinen vurderes ut fra individuell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "KOL",
+              "label": "KOL ( Koleravaksine )",
+              "reason": "Vaksinen vurderes ut fra individuell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningokokk vurderes ved generell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "KOL",
+              "label": "Kolera",
+              "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            }
+          ],
+          "protected": [
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Dekket via 5 registrerte dose(r), sist 2023-10-02.",
+              "status": "protected"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Dekket via 2 registrerte dose(r), sist 2022-10-03.",
+              "status": "protected"
+            }
+          ],
+          "malaria": [
+            "India: I enkelte områder er det høyere risiko, særlig i \"hilly and tribal areas\". Dette gjelder hovedsakelig deler av østlige og nordlige delstater inkl. områder i Assam, Tripura, Meghalaya og Mizoramog, Chhattisgarh, Jharkhand, Madhya Pradesh, Maharasthra og Odisha. Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka. Informasjon om India og malaria (travelhealthpro.org)"
+          ],
+          "alerts": [
+            "Antigua og Barbuda: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+            "India: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden."
+          ],
+          "doctorReviewFlags": [
+            "complex_multi_destination"
+          ]
+        }
+      ]
+    },
+    "status": "doctor_review",
+    "flaggedReasons": [
+      "complex_multi_destination"
+    ],
+    "createdAt": "2026-03-26T16:10:05.670Z"
+  },
+  {
+    "id": "b4cdc1d3-d931-4580-bedc-50d669c61493",
+    "patientNin": "11129098765",
+    "patientName": "Aisha Rahman",
+    "familyMembers": [
+      "11129098765"
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 5
+      },
+      {
+        "country": "Angola",
+        "durationWeeks": 8
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "11129098765",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 5
+        },
+        {
+          "country": "Angola",
+          "durationWeeks": 8
+        }
+      ],
+      "tripType": "stay_with_locals",
+      "stayWithLocals": false,
+      "simpleConditions": true,
+      "mainActivity": "",
+      "activities": [
+        "humanitarian_work",
+        "animal_contact",
+        "sailing"
+      ],
+      "travelMonth": "juli",
+      "areaDescription": "",
+      "needsMalariaMedication": true,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "2026-05-22",
+      "additionalInformation": "",
+      "patientName": "Aisha Rahman",
+      "recommendations": {
+        "summary": "11 vaksiner anbefales, 9 vurderes og 1 er allerede dekket.",
+        "doctorReviewRequired": true,
+        "details": [
+          {
+            "patientNin": "11129098765",
+            "patientName": "Aisha Rahman",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 5
+              },
+              {
+                "country": "Angola",
+                "durationWeeks": 8
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Grunnbeskyttelse anbefalt for Angola.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Grunnbeskyttelse anbefalt for Angola.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitt B styrkes av eksponering og lengre opphold.",
+                "status": "anbefales"
+              },
+              {
+                "id": "G",
+                "label": "G ( Gulfebervaksine )",
+                "reason": "Grunnbeskyttelse anbefalt for Angola.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Rab",
+                "label": "Rab ( Rabiesvaksine )",
+                "reason": "Anbefales for mange reisende til Angola.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyf ( Tyfoidvaksine )",
+                "reason": "Tyfoid styrkes ved lengre opphold eller enklere forhold.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Grunnbeskyttelse anbefalt for Angola. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Grunnbeskyttelse anbefalt for Angola. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitt B styrkes av eksponering og lengre opphold. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Grunnbeskyttelse anbefalt for Angola. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyfoid",
+                "reason": "Tyfoid styrkes ved lengre opphold eller enklere forhold. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaksinen vurderes ut fra individuell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningokokk vurderes ved generell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE vurderes hvis turen er bynær.",
+                "status": "vurderes"
+              },
+              {
+                "id": "BCG",
+                "label": "BCG ( Vaksine mot tuberkulose )",
+                "reason": "Vaksinen vurderes ut fra individuell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "KOL",
+                "label": "KOL ( Koleravaksine )",
+                "reason": "Vaksinen vurderes ut fra individuell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningokokk vurderes ved generell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE vurderes hvis turen er bynær. Har 1 dose(r), men trenger oppdatering basert pa varighet eller dosetall.",
+                "status": "booster"
+              },
+              {
+                "id": "KOL",
+                "label": "Kolera",
+                "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              }
+            ],
+            "protected": [
+              {
+                "id": "Rab",
+                "label": "Rabies",
+                "reason": "Dekket via 2 registrerte dose(r), sist 2022-04-11.",
+                "status": "protected"
+              }
+            ],
+            "malaria": [
+              "Angola: Hele landet: Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka."
+            ],
+            "alerts": [
+              "Angola: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+              "Angola: Poliovaksinering: Reisende (uansett alder) som skal oppholde seg i dette landet i over 4 uker oppfordres til å ta poliovaksine mellom 4 uker og 12 måneder før de forlater landet.",
+              "Angola: krav om poliovaksine ved utreise etter lengre opphold."
+            ],
+            "doctorReviewFlags": [
+              "complex_multi_destination"
+            ]
+          }
+        ]
+      },
+      "flaggedReasons": [
+        "complex_multi_destination"
+      ]
+    },
+    "recommendations": {
+      "summary": "11 vaksiner anbefales, 9 vurderes og 1 er allerede dekket.",
+      "doctorReviewRequired": true,
+      "details": [
+        {
+          "patientNin": "11129098765",
+          "patientName": "Aisha Rahman",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 5
+            },
+            {
+              "country": "Angola",
+              "durationWeeks": 8
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Grunnbeskyttelse anbefalt for Angola.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Grunnbeskyttelse anbefalt for Angola.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitt B styrkes av eksponering og lengre opphold.",
+              "status": "anbefales"
+            },
+            {
+              "id": "G",
+              "label": "G ( Gulfebervaksine )",
+              "reason": "Grunnbeskyttelse anbefalt for Angola.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Rab",
+              "label": "Rab ( Rabiesvaksine )",
+              "reason": "Anbefales for mange reisende til Angola.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyf ( Tyfoidvaksine )",
+              "reason": "Tyfoid styrkes ved lengre opphold eller enklere forhold.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Grunnbeskyttelse anbefalt for Angola. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Grunnbeskyttelse anbefalt for Angola. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitt B styrkes av eksponering og lengre opphold. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Grunnbeskyttelse anbefalt for Angola. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyfoid",
+              "reason": "Tyfoid styrkes ved lengre opphold eller enklere forhold. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaksinen vurderes ut fra individuell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningokokk vurderes ved generell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE vurderes hvis turen er bynær.",
+              "status": "vurderes"
+            },
+            {
+              "id": "BCG",
+              "label": "BCG ( Vaksine mot tuberkulose )",
+              "reason": "Vaksinen vurderes ut fra individuell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "KOL",
+              "label": "KOL ( Koleravaksine )",
+              "reason": "Vaksinen vurderes ut fra individuell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningokokk vurderes ved generell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE vurderes hvis turen er bynær. Har 1 dose(r), men trenger oppdatering basert pa varighet eller dosetall.",
+              "status": "booster"
+            },
+            {
+              "id": "KOL",
+              "label": "Kolera",
+              "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            }
+          ],
+          "protected": [
+            {
+              "id": "Rab",
+              "label": "Rabies",
+              "reason": "Dekket via 2 registrerte dose(r), sist 2022-04-11.",
+              "status": "protected"
+            }
+          ],
+          "malaria": [
+            "Angola: Hele landet: Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka."
+          ],
+          "alerts": [
+            "Angola: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+            "Angola: Poliovaksinering: Reisende (uansett alder) som skal oppholde seg i dette landet i over 4 uker oppfordres til å ta poliovaksine mellom 4 uker og 12 måneder før de forlater landet.",
+            "Angola: krav om poliovaksine ved utreise etter lengre opphold."
+          ],
+          "doctorReviewFlags": [
+            "complex_multi_destination"
+          ]
+        }
+      ]
+    },
+    "status": "doctor_review",
+    "flaggedReasons": [
+      "complex_multi_destination"
+    ],
+    "createdAt": "2026-03-26T15:55:28.929Z"
+  },
+  {
+    "id": "c2003d98-4c33-422b-8419-6c79bcac13ec",
+    "patientNin": "12078512345",
+    "patientName": "Ingrid Solheim",
+    "familyMembers": [
+      "12078512345"
+    ],
+    "destinations": [
+      {
+        "country": "Sverige",
+        "durationWeeks": 5
+      },
+      {
+        "country": "Angola",
+        "durationWeeks": 8
+      }
+    ],
+    "travelForm": {
+      "applicantNin": "12078512345",
+      "dependants": [],
+      "destinations": [
+        {
+          "country": "Sverige",
+          "durationWeeks": 5
+        },
+        {
+          "country": "Angola",
+          "durationWeeks": 8
+        }
+      ],
+      "tripType": "stay_with_locals",
+      "stayWithLocals": false,
+      "simpleConditions": true,
+      "mainActivity": "",
+      "activities": [
+        "humanitarian_work",
+        "animal_contact",
+        "sailing"
+      ],
+      "travelMonth": "juli",
+      "areaDescription": "",
+      "needsMalariaMedication": true,
+      "feverOrInfection": false,
+      "highBloodPressure": false,
+      "neurologicalDisease": false,
+      "immunodeficiency": false,
+      "bleedingCondition": false,
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "seriousAllergyDetails": "",
+      "vaccineOrEggAllergy": false,
+      "vaccineOrEggAllergyDetails": "",
+      "recentMedication": false,
+      "recentMedicationDetails": "",
+      "immunosuppressiveMedication": false,
+      "immunosuppressiveMedicationDetails": "",
+      "departureDate": "2026-05-22",
+      "additionalInformation": "",
+      "patientName": "Ingrid Solheim",
+      "recommendations": {
+        "summary": "12 vaksiner anbefales, 9 vurderes og 0 er allerede dekket.",
+        "doctorReviewRequired": true,
+        "details": [
+          {
+            "patientNin": "12078512345",
+            "patientName": "Ingrid Solheim",
+            "destinations": [
+              {
+                "country": "Sverige",
+                "durationWeeks": 5
+              },
+              {
+                "country": "Angola",
+                "durationWeeks": 8
+              }
+            ],
+            "recommended": [
+              {
+                "id": "dTP-IPV",
+                "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+                "reason": "Grunnbeskyttelse anbefalt for Angola.",
+                "status": "anbefales"
+              },
+              {
+                "id": "MMR",
+                "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+                "reason": "Grunnbeskyttelse anbefalt for Angola.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Hep",
+                "label": "Hep B ( Hepatitt B-vaksine )",
+                "reason": "Hepatitt B styrkes av eksponering og lengre opphold.",
+                "status": "anbefales"
+              },
+              {
+                "id": "G",
+                "label": "G ( Gulfebervaksine )",
+                "reason": "Grunnbeskyttelse anbefalt for Angola.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Rab",
+                "label": "Rab ( Rabiesvaksine )",
+                "reason": "Anbefales for mange reisende til Angola.",
+                "status": "anbefales"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyf ( Tyfoidvaksine )",
+                "reason": "Tyfoid styrkes ved lengre opphold eller enklere forhold.",
+                "status": "anbefales"
+              },
+              {
+                "id": "dTP-IPV",
+                "label": "Stivkrampe, difteri, kikhoste og polio",
+                "reason": "Grunnbeskyttelse anbefalt for Angola. Har 2 dose(r), men trenger oppdatering basert pa varighet eller dosetall.",
+                "status": "booster"
+              },
+              {
+                "id": "MMR",
+                "label": "Meslinger, kusma og rode hunder",
+                "reason": "Grunnbeskyttelse anbefalt for Angola. Har 1 dose(r), men trenger oppdatering basert pa varighet eller dosetall.",
+                "status": "missing"
+              },
+              {
+                "id": "Hep B",
+                "label": "Hepatitt B",
+                "reason": "Hepatitt B styrkes av eksponering og lengre opphold. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Grunnbeskyttelse anbefalt for Angola. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "Rab",
+                "label": "Rabies",
+                "reason": "Anbefales for mange reisende til Angola. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "Tyf",
+                "label": "Tyfoid",
+                "reason": "Tyfoid styrkes ved lengre opphold eller enklere forhold. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              }
+            ],
+            "consider": [
+              {
+                "id": "Influensa",
+                "label": "Influensa ( Vaksine mot sesonginfluensa )",
+                "reason": "Vaksinen vurderes ut fra individuell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "Men",
+                "label": "Men B ( Meningokokk B-vaksine )",
+                "reason": "Meningokokk vurderes ved generell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "TBE",
+                "label": "TBE ( Skogflåttencefalittvaksine )",
+                "reason": "TBE vurderes hvis turen er bynær.",
+                "status": "vurderes"
+              },
+              {
+                "id": "BCG",
+                "label": "BCG ( Vaksine mot tuberkulose )",
+                "reason": "Vaksinen vurderes ut fra individuell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "KOL",
+                "label": "KOL ( Koleravaksine )",
+                "reason": "Vaksinen vurderes ut fra individuell risiko.",
+                "status": "vurderes"
+              },
+              {
+                "id": "G",
+                "label": "Gulfeber",
+                "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "Men B",
+                "label": "Meningokokk B",
+                "reason": "Meningokokk vurderes ved generell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "TBE",
+                "label": "Skogflattencefalitt",
+                "reason": "TBE vurderes hvis turen er bynær. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              },
+              {
+                "id": "KOL",
+                "label": "Kolera",
+                "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+                "status": "missing"
+              }
+            ],
+            "protected": [],
+            "malaria": [
+              "Angola: Hele landet: Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka."
+            ],
+            "alerts": [
+              "Angola: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+              "Angola: Poliovaksinering: Reisende (uansett alder) som skal oppholde seg i dette landet i over 4 uker oppfordres til å ta poliovaksine mellom 4 uker og 12 måneder før de forlater landet.",
+              "Angola: krav om poliovaksine ved utreise etter lengre opphold."
+            ],
+            "doctorReviewFlags": [
+              "complex_multi_destination"
+            ]
+          }
+        ]
+      },
+      "flaggedReasons": [
+        "complex_multi_destination"
+      ]
+    },
+    "recommendations": {
+      "summary": "12 vaksiner anbefales, 9 vurderes og 0 er allerede dekket.",
+      "doctorReviewRequired": true,
+      "details": [
+        {
+          "patientNin": "12078512345",
+          "patientName": "Ingrid Solheim",
+          "destinations": [
+            {
+              "country": "Sverige",
+              "durationWeeks": 5
+            },
+            {
+              "country": "Angola",
+              "durationWeeks": 8
+            }
+          ],
+          "recommended": [
+            {
+              "id": "dTP-IPV",
+              "label": "dTP-IPV ( Vaksine mot difteri, stivkrampe, kikhoste og poliomyelitt )",
+              "reason": "Grunnbeskyttelse anbefalt for Angola.",
+              "status": "anbefales"
+            },
+            {
+              "id": "MMR",
+              "label": "MMR ( Vaksine mot meslinger, kusma og røde hunder )",
+              "reason": "Grunnbeskyttelse anbefalt for Angola.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Hep",
+              "label": "Hep B ( Hepatitt B-vaksine )",
+              "reason": "Hepatitt B styrkes av eksponering og lengre opphold.",
+              "status": "anbefales"
+            },
+            {
+              "id": "G",
+              "label": "G ( Gulfebervaksine )",
+              "reason": "Grunnbeskyttelse anbefalt for Angola.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Rab",
+              "label": "Rab ( Rabiesvaksine )",
+              "reason": "Anbefales for mange reisende til Angola.",
+              "status": "anbefales"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyf ( Tyfoidvaksine )",
+              "reason": "Tyfoid styrkes ved lengre opphold eller enklere forhold.",
+              "status": "anbefales"
+            },
+            {
+              "id": "dTP-IPV",
+              "label": "Stivkrampe, difteri, kikhoste og polio",
+              "reason": "Grunnbeskyttelse anbefalt for Angola. Har 2 dose(r), men trenger oppdatering basert pa varighet eller dosetall.",
+              "status": "booster"
+            },
+            {
+              "id": "MMR",
+              "label": "Meslinger, kusma og rode hunder",
+              "reason": "Grunnbeskyttelse anbefalt for Angola. Har 1 dose(r), men trenger oppdatering basert pa varighet eller dosetall.",
+              "status": "missing"
+            },
+            {
+              "id": "Hep B",
+              "label": "Hepatitt B",
+              "reason": "Hepatitt B styrkes av eksponering og lengre opphold. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Grunnbeskyttelse anbefalt for Angola. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "Rab",
+              "label": "Rabies",
+              "reason": "Anbefales for mange reisende til Angola. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "Tyf",
+              "label": "Tyfoid",
+              "reason": "Tyfoid styrkes ved lengre opphold eller enklere forhold. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            }
+          ],
+          "consider": [
+            {
+              "id": "Influensa",
+              "label": "Influensa ( Vaksine mot sesonginfluensa )",
+              "reason": "Vaksinen vurderes ut fra individuell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "Men",
+              "label": "Men B ( Meningokokk B-vaksine )",
+              "reason": "Meningokokk vurderes ved generell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "TBE",
+              "label": "TBE ( Skogflåttencefalittvaksine )",
+              "reason": "TBE vurderes hvis turen er bynær.",
+              "status": "vurderes"
+            },
+            {
+              "id": "BCG",
+              "label": "BCG ( Vaksine mot tuberkulose )",
+              "reason": "Vaksinen vurderes ut fra individuell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "KOL",
+              "label": "KOL ( Koleravaksine )",
+              "reason": "Vaksinen vurderes ut fra individuell risiko.",
+              "status": "vurderes"
+            },
+            {
+              "id": "G",
+              "label": "Gulfeber",
+              "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "Men B",
+              "label": "Meningokokk B",
+              "reason": "Meningokokk vurderes ved generell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "TBE",
+              "label": "Skogflattencefalitt",
+              "reason": "TBE vurderes hvis turen er bynær. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            },
+            {
+              "id": "KOL",
+              "label": "Kolera",
+              "reason": "Vaksinen vurderes ut fra individuell risiko. Ingen registrerte doser i SYSVAK-emulatoren.",
+              "status": "missing"
+            }
+          ],
+          "protected": [],
+          "malaria": [
+            "Angola: Hele landet: Anbefaling om myggstikk- og legemiddelprofylakse. For nærmere omtale av profylakse, se avsnittet om forebyggende tiltak i kapittelet om malaria i smittevernhåndboka."
+          ],
+          "alerts": [
+            "Angola: Myggoverførte sykdommer Det kan være økt risiko for smitte fra mygg i dette landet. Vi oppfordrer deg derfor til å sette deg godt inn i rådene i «Insektstikk og -bitt» lenger ned på siden.",
+            "Angola: Poliovaksinering: Reisende (uansett alder) som skal oppholde seg i dette landet i over 4 uker oppfordres til å ta poliovaksine mellom 4 uker og 12 måneder før de forlater landet.",
+            "Angola: krav om poliovaksine ved utreise etter lengre opphold."
+          ],
+          "doctorReviewFlags": [
+            "complex_multi_destination"
+          ]
+        }
+      ]
+    },
+    "status": "doctor_review",
+    "flaggedReasons": [
+      "complex_multi_destination"
+    ],
+    "createdAt": "2026-03-26T15:54:23.396Z"
+  },
+  {
+    "id": "c-1001",
+    "patientNin": "12078512345",
+    "patientName": "Ingrid Solheim",
+    "familyMembers": [
+      "12078512345",
+      "04091654321"
+    ],
+    "destinations": [
+      {
+        "country": "Indonesia",
+        "durationWeeks": 5
+      },
+      {
+        "country": "Kina",
+        "durationWeeks": 2
+      }
+    ],
+    "travelForm": {
+      "tripType": "tourist",
+      "stayWithLocals": false,
+      "simpleConditions": true,
+      "activities": [
+        "backpacking",
+        "forest_hiking"
+      ],
+      "travelMonth": "July",
+      "areaDescription": "Java, Bali and some rural hiking",
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "vaccineOrEggAllergy": false,
+      "immunosuppressed": false,
+      "bleedingCondition": false,
+      "feverOrInfection": false,
+      "departureDate": "2026-06-20"
+    },
+    "recommendations": {
+      "summary": "Missing boosters and travel vaccines before departure.",
+      "doctorReviewRequired": false
+    },
+    "status": "submitted",
+    "flaggedReasons": [],
+    "createdAt": "2026-03-24T10:45:00Z"
+  },
+  {
+    "id": "c-1002",
+    "patientNin": "22069288888",
+    "patientName": "Sofie Berg",
+    "familyMembers": [
+      "22069288888",
+      "01012412399"
+    ],
+    "destinations": [
+      {
+        "country": "Afghanistan",
+        "durationWeeks": 6
+      }
+    ],
+    "travelForm": {
+      "tripType": "stay_with_locals",
+      "stayWithLocals": true,
+      "simpleConditions": true,
+      "activities": [
+        "humanitarian_work",
+        "animal_contact"
+      ],
+      "travelMonth": "May",
+      "areaDescription": "Kabul and nearby rural areas",
+      "pregnant": true,
+      "breastfeeding": false,
+      "seriousAllergy": false,
+      "vaccineOrEggAllergy": false,
+      "immunosuppressed": false,
+      "bleedingCondition": false,
+      "feverOrInfection": false,
+      "departureDate": "2026-04-18"
+    },
+    "recommendations": {
+      "summary": "Requires physician review due to pregnancy, infant travelling and polio exit requirements.",
+      "doctorReviewRequired": true
+    },
+    "status": "doctor_review",
+    "flaggedReasons": [
+      "pregnant",
+      "child_under_2",
+      "complex_multi_destination"
+    ],
+    "createdAt": "2026-03-25T09:10:00Z"
+  },
+  {
+    "id": "c-1003",
+    "patientNin": "11129098765",
+    "patientName": "Aisha Rahman",
+    "familyMembers": [
+      "11129098765"
+    ],
+    "destinations": [
+      {
+        "country": "Tanzania",
+        "durationWeeks": 3
+      }
+    ],
+    "travelForm": {
+      "tripType": "business",
+      "stayWithLocals": false,
+      "simpleConditions": false,
+      "activities": [
+        "healthcare_work"
+      ],
+      "travelMonth": "September",
+      "areaDescription": "Dar es Salaam and field clinic outside city",
+      "pregnant": false,
+      "breastfeeding": false,
+      "seriousAllergy": true,
+      "vaccineOrEggAllergy": true,
+      "immunosuppressed": false,
+      "bleedingCondition": false,
+      "feverOrInfection": false,
+      "departureDate": "2026-07-02"
+    },
+    "recommendations": {
+      "summary": "Escalated for allergy assessment and yellow fever discussion.",
+      "doctorReviewRequired": true
+    },
+    "status": "doctor_review",
+    "flaggedReasons": [
+      "serious_allergy",
+      "vaccine_or_egg_allergy"
+    ],
+    "createdAt": "2026-03-26T08:15:00Z"
+  }
+]

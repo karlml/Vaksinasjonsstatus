@@ -1,0 +1,231 @@
+{
+  "metadata": {
+    "title": "Vaccination Status Demo",
+    "description": "Demo for common vaccines, travel vaccines and SYSVAK emulator."
+  },
+  "nav": {
+    "main": "Main navigation",
+    "vaccines": "Vaccines",
+    "travel_vaccines": "Travel Vaccines",
+    "other_vaccines": "Other Vaccines",
+    "admin": "Admin",
+    "doctor_review": "Doctor Review",
+    "vaccine_data": "Vaccine Data",
+    "engine": "Engine",
+    "white_label": "White Label",
+    "sysvak": "SYSVAK"
+  },
+  "locale_switcher": {
+    "label": "Language"
+  },
+  "vaccines": {
+    "eyebrow": "Vaccines",
+    "title": "What do you need help with?",
+    "travel": {
+      "title": "Travel Vaccines",
+      "description": "Get recommended vaccines based on destination, health status and previous vaccinations."
+    },
+    "other": {
+      "title": "Other Vaccines",
+      "description": "Overview and advice for vaccines not related to travel."
+    }
+  },
+  "other_vaccines": {
+    "title": "Other Vaccines"
+  },
+  "wizard": {
+    "steps": {
+      "destinations": "Destinations",
+      "travel_details": "Travel Details",
+      "health_declaration": "Health Declaration",
+      "recommendation_preview": "Initial Recommendation",
+      "recommendation": "Recommendation",
+      "departure_date": "Departure Date",
+      "book_appointment": "Book Appointment"
+    },
+    "step_status": {
+      "done": "Done",
+      "active": "Active",
+      "next": "Next step"
+    },
+    "of": "of",
+    "destinations": {
+      "subtitle": "Select up to six countries and set duration per stay.",
+      "country_label": "Country {index}",
+      "duration_label": "Travel duration",
+      "duration_under_1_week": "< 1 week",
+      "duration_1_4_weeks": "1–4 weeks",
+      "duration_4_8_weeks": "4–8 weeks",
+      "duration_over_8_weeks": "> 8 weeks",
+      "add_destination": "Add destination",
+      "search_label": "Where are you traveling?",
+      "search_placeholder": "Search for a country (e.g., Thailand)",
+      "popular": "Popular destinations",
+      "stop": "Stop {index}"
+    },
+    "travel_details": {
+      "subtitle": "Capture the conditions FHI uses to differentiate recommended and consider.",
+      "main_activity": "Main Activity",
+      "travel_month": "Travel Month",
+      "area_environment": "Area and environment",
+      "stay_with_locals": "Stay with locals",
+      "basic_conditions": "Basic sanitary conditions",
+      "activity_placeholder": "Festival, scout camp, beach holiday, long trek..."
+    },
+    "trip_types": {
+      "tourist": "Tourist",
+      "business": "Business",
+      "stay_with_locals": "Stay with locals"
+    },
+    "activities": {
+      "backpacking": "Backpacking",
+      "forest_hiking": "Forest hiking",
+      "animal_contact": "Animal contact",
+      "healthcare_work": "Healthcare work",
+      "humanitarian_work": "Humanitarian work",
+      "student_exchange": "Student exchange",
+      "festival": "Festival",
+      "sailing": "Sailing",
+      "sexual_risk": "Sexual risk"
+    },
+    "family": {
+      "subtitle": "Select main patient and add children or other dependants with fictional ID number.",
+      "main_patient": "Main Patient",
+      "select_patient": "Select patient",
+      "select_patient_hint": "Select a fictional patient to activate family view.",
+      "selected_members_title": "Selected family members",
+      "selected_members_subtitle": "These will be included in the SYSVAK lookup and receive individual recommendations."
+    },
+    "health": {
+      "subtitle": "Answers that may trigger doctor review or contraindications.",
+      "pregnant": "Pregnant",
+      "breastfeeding": "Breastfeeding",
+      "fever_infection": "Fever or infection",
+      "bleeding_condition": "Bleeding disorder",
+      "serious_allergy": "Serious allergic reaction",
+      "vaccine_egg_allergy": "Allergy to vaccines or eggs",
+      "immunosuppressive": "Immunosuppressive medication",
+      "allergy_details": "Details about serious allergy",
+      "other_info": "Other relevant information"
+    },
+    "departure": {
+      "subtitle": "Used for vaccination timeline and suggest booking.",
+      "departure_date": "Departure Date",
+      "malaria_medication": "Wants preventive malaria medication?",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "recommendation": {
+      "subtitle": "The engine combines FHI categories, activities, stays and SYSVAK emulator.",
+      "pre_login_subtitle": "Based on destination and health information — without your vaccination history.",
+      "post_login_subtitle": "Includes SYSVAK lookup and your personal vaccination history.",
+      "flagged_alert": "Case sent for doctor review",
+      "can_proceed": "Can proceed to booking",
+      "weeks": "weeks",
+      "recommended_title": "Recommended",
+      "consider_title": "Consider",
+      "already_covered_title": "Already covered",
+      "alerts_title": "Alerts",
+      "run_engine_hint": "Run the engine from the previous step to see recommendations.",
+      "loading_hint": "Calculating initial recommendations..."
+    },
+    "bankid": {
+      "title": "Sign in with BankID",
+      "subtitle": "Sign in to see what you're already covered for, based on your vaccination history in SYSVAK.",
+      "select_user": "Select user (mock)",
+      "select_user_placeholder": "Select a user...",
+      "signed_in_as": "Signed in as",
+      "add_family_title": "Add travelling companions",
+      "add_family_subtitle": "Select family members travelling with you."
+    },
+    "booking": {
+      "subtitle": "A simple mock booking flow for the demo.",
+      "select_pharmacy": "Select pharmacy",
+      "available_times": "Available times",
+      "select_time": "Select time",
+      "confirmation_title": "Confirmation",
+      "confirmation_subtitle": "This mock shows how the booking can be completed in the same flow."
+    },
+    "navigation": {
+      "back": "Back",
+      "calculating": "Calculating...",
+      "run_engine": "Run engine",
+      "check_missing": "Check what's missing",
+      "next_step": "Next step",
+      "finish": "Finish"
+    }
+  },
+  "doctor_review": {
+    "title": "Doctor Review",
+    "subtitle": "A simple queue of cases requiring medical assessment in the demo.",
+    "empty": "No cases waiting for doctor review.",
+    "badge": "Doctor Review",
+    "weeks": "weeks",
+    "see_details": "See details",
+    "set_as": "Set as {status}"
+  },
+  "vaccine_data": {
+    "search_placeholder": "Search country...",
+    "search_hint": "Search for a country to edit its vaccine data.",
+    "recommended_all": "Recommended for all",
+    "recommended_many": "Recommended for many",
+    "individual_risk": "Individual risk",
+    "malaria": "Malaria",
+    "special_requirements": "Special requirements",
+    "save_changes": "Save changes",
+    "delete_country": "Delete country",
+    "saved": "Saved"
+  },
+  "engine": {
+    "loading": "Loading engine rules...",
+    "title": "Travel Vaccine Engine",
+    "subtitle": "Adjust rules, flags and mapping without changing code.",
+    "offers_yellow_fever": "Offers yellow fever vaccine: {value}",
+    "yes": "Yes",
+    "no": "No",
+    "thresholds_title": "Thresholds",
+    "activity_mapping_title": "Activity Mapping",
+    "activity_mapping_subtitle": "Which technical triggers are activated by the form choices.",
+    "sysvak_mapping_title": "SYSVAK mapping",
+    "fhi_vaccine": "FHI Vaccine",
+    "sysvak_codes": "SYSVAK Codes",
+    "duration": "Duration",
+    "years": "yr",
+    "save_rules": "Save engine rules",
+    "saved": "Saved"
+  },
+  "white_label": {
+    "loading": "Loading themes...",
+    "title": "White-label studio",
+    "subtitle": "Same product, new logo and new tone in seconds.",
+    "active_theme": "Active theme",
+    "design_guideline": "Design guideline",
+    "design_tokens": "Design tokens",
+    "primary_color": "Primary",
+    "accent_lime": "Accent lime",
+    "heading_font": "Heading font",
+    "logo_svg_path": "Logo SVG path",
+    "save_activate": "Save and activate",
+    "export_css": "Export CSS",
+    "live_preview_title": "Live preview",
+    "live_preview_subtitle": "Real-time preview of header, card and CTA.",
+    "preview_description": "Change colours, typography and assets in admin and show product scalability in one minute.",
+    "primary_button": "Primary button",
+    "secondary_button": "Secondary button",
+    "saved": "Saved"
+  },
+  "sysvak": {
+    "title": "SYSVAK Emulator",
+    "subtitle": "Search for fictional persons and view vaccination history used by the engine.",
+    "search_placeholder": "Search name or personal ID",
+    "select_person": "Select person",
+    "coverage_subtitle": "Historical and newer codes can both be used in coverage analysis.",
+    "date": "Date",
+    "sysvak_code": "SYSVAK Code",
+    "preparation": "Preparation",
+    "dose": "Dose",
+    "registered_by": "Registered by",
+    "batch": "Batch",
+    "select_patient_hint": "Select a patient to view their history."
+  }
+}

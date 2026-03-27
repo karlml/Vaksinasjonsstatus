@@ -1,0 +1,324 @@
+:root[data-theme="vitusapotek"],
+[data-theme="vitusapotek"],
+.theme-vitusapotek {
+  --vitus-logo-svg: url("/assets/logos/vitusapotek-logo.svg");
+
+  --vitus-color-brand-primary: #166729;
+  --vitus-color-brand-primary-dark: #005b2d;
+  --vitus-color-brand-primary-deep: #01540a;
+  --vitus-color-brand-primary-hover: #29733a;
+  --vitus-color-brand-primary-active: #61986e;
+  --vitus-color-brand-link-green: #00884f;
+  --vitus-color-brand-alt-green: #177424;
+  --vitus-color-brand-lime: #84bf41;
+  --vitus-color-brand-mid-green: #58ae57;
+  --vitus-color-brand-bright-lime: #97be0d;
+  --vitus-color-brand-tint: rgba(132, 191, 65, 0.2);
+
+  --vitus-color-white: #ffffff;
+  --vitus-color-text-primary: #404040;
+  --vitus-color-text-secondary: #6b6b6a;
+  --vitus-color-text-muted: #777777;
+  --vitus-color-text-subtle: #a4a4a4;
+  --vitus-color-text-dark: #1a1a1a;
+  --vitus-color-black: #000000;
+
+  --vitus-color-border-default: #e0e0e0;
+  --vitus-color-border-soft: #e5e5e5;
+  --vitus-color-border-alt: #dddddd;
+  --vitus-color-border-button: #cdd1d5;
+
+  --vitus-color-surface-soft: #f5f8f9;
+  --vitus-color-surface-green-soft: #eef4ef;
+  --vitus-color-surface-green-soft-alt: #f7faf2;
+  --vitus-color-surface-neutral-soft: #f9f9f9;
+  --vitus-color-surface-cool-soft: #f2f4f7;
+  --vitus-color-surface-slate-soft: #f1f5f9;
+
+  --vitus-color-semantic-success: #166729;
+  --vitus-color-semantic-success-soft: rgba(132, 191, 65, 0.2);
+  --vitus-color-semantic-error: #d71920;
+  --vitus-color-semantic-warning: #faa732;
+  --vitus-color-semantic-warning-border: #ffbb36;
+  --vitus-color-semantic-warning-bg: #fff7e9;
+  --vitus-color-semantic-promo: #af4303;
+  --vitus-color-semantic-promo-bg: #f1e0d1;
+  --vitus-color-semantic-info: #2b98ce;
+  --vitus-color-semantic-info-alt: #0486e0;
+
+  --vitus-font-family-base: "Lato", "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --vitus-font-family-heading: "Lato", "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --vitus-font-family-navigation: "Inter", "Lato", "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --vitus-font-weight-light: 300;
+  --vitus-font-weight-regular: 400;
+  --vitus-font-weight-semibold: 600;
+  --vitus-font-weight-bold: 700;
+
+  --vitus-font-size-xs: 12px;
+  --vitus-font-size-sm: 14px;
+  --vitus-font-size-base: 16px;
+  --vitus-font-size-lg: 18px;
+  --vitus-font-size-xl: 20px;
+  --vitus-font-size-2xl: 24px;
+  --vitus-font-size-3xl: 32px;
+  --vitus-font-size-4xl: 40px;
+
+  --vitus-line-height-xs: 16px;
+  --vitus-line-height-sm: 20px;
+  --vitus-line-height-base: 24px;
+  --vitus-line-height-lg: 24px;
+  --vitus-line-height-xl: 24px;
+  --vitus-line-height-2xl: 28px;
+  --vitus-line-height-3xl: 36px;
+  --vitus-line-height-4xl: 44px;
+
+  --vitus-space-1: 4px;
+  --vitus-space-2: 8px;
+  --vitus-space-3: 12px;
+  --vitus-space-4: 16px;
+  --vitus-space-5: 20px;
+  --vitus-space-6: 24px;
+  --vitus-space-8: 32px;
+  --vitus-space-10: 40px;
+  --vitus-space-12: 48px;
+  --vitus-space-16: 64px;
+
+  --vitus-radius-sm: 4px;
+  --vitus-radius-md: 5px;
+  --vitus-radius-lg: 10px;
+  --vitus-radius-xl: 20px;
+  --vitus-radius-pill: 30px;
+  --vitus-radius-pill-lg: 32px;
+  --vitus-radius-full: 100px;
+  --vitus-radius-circle: 50%;
+
+  --vitus-shadow-card: 0 0 10px 0 rgba(0, 0, 0, 0.13);
+  --vitus-shadow-dropdown: 0 6px 12px rgba(0, 0, 0, 0.175);
+  --vitus-shadow-elevated: 0 2px 6px rgba(0, 0, 0, 0.2);
+  --vitus-shadow-modal: 0 5px 15px rgba(0, 0, 0, 0.5);
+
+  --vitus-button-height: 48px;
+  --vitus-input-height: 48px;
+  --vitus-search-height: 48px;
+}
+
+[data-theme="vitusapotek"],
+.theme-vitusapotek {
+  color: var(--vitus-color-text-primary);
+  background-color: var(--vitus-color-white);
+  font-family: var(--vitus-font-family-base);
+  font-size: var(--vitus-font-size-base);
+  line-height: var(--vitus-line-height-base);
+}
+
+[data-theme="vitusapotek"] h1,
+[data-theme="vitusapotek"] h2,
+[data-theme="vitusapotek"] h3,
+[data-theme="vitusapotek"] h4,
+.theme-vitusapotek h1,
+.theme-vitusapotek h2,
+.theme-vitusapotek h3,
+.theme-vitusapotek h4 {
+  margin: 0;
+  color: var(--vitus-color-text-dark);
+  font-family: var(--vitus-font-family-heading);
+  font-weight: var(--vitus-font-weight-bold);
+}
+
+[data-theme="vitusapotek"] h1,
+.theme-vitusapotek h1 {
+  font-size: var(--vitus-font-size-4xl);
+  line-height: var(--vitus-line-height-4xl);
+}
+
+[data-theme="vitusapotek"] h2,
+.theme-vitusapotek h2 {
+  font-size: var(--vitus-font-size-3xl);
+  line-height: var(--vitus-line-height-3xl);
+}
+
+[data-theme="vitusapotek"] h3,
+.theme-vitusapotek h3 {
+  font-size: var(--vitus-font-size-2xl);
+  line-height: var(--vitus-line-height-2xl);
+}
+
+[data-theme="vitusapotek"] h4,
+.theme-vitusapotek h4 {
+  font-size: var(--vitus-font-size-xl);
+  line-height: var(--vitus-line-height-xl);
+}
+
+[data-theme="vitusapotek"] a,
+.theme-vitusapotek a {
+  color: var(--vitus-color-brand-link-green);
+}
+
+[data-theme="vitusapotek"] .vitus-button,
+.theme-vitusapotek .vitus-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--vitus-button-height);
+  padding: 12px 24px;
+  border: 1px solid transparent;
+  border-radius: var(--vitus-radius-pill);
+  font-family: var(--vitus-font-family-base);
+  font-size: var(--vitus-font-size-base);
+  line-height: var(--vitus-line-height-base);
+  font-weight: var(--vitus-font-weight-bold);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
+}
+
+[data-theme="vitusapotek"] .vitus-button:focus-visible,
+.theme-vitusapotek .vitus-button:focus-visible,
+[data-theme="vitusapotek"] .vitus-input:focus-visible,
+.theme-vitusapotek .vitus-input:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(132, 191, 65, 0.25);
+}
+
+[data-theme="vitusapotek"] .vitus-button--primary,
+.theme-vitusapotek .vitus-button--primary {
+  color: var(--vitus-color-white);
+  background-color: var(--vitus-color-brand-primary);
+}
+
+[data-theme="vitusapotek"] .vitus-button--primary:hover,
+.theme-vitusapotek .vitus-button--primary:hover {
+  background-color: var(--vitus-color-brand-primary-hover);
+}
+
+[data-theme="vitusapotek"] .vitus-button--primary:active,
+[data-theme="vitusapotek"] .vitus-button--primary:focus-visible,
+.theme-vitusapotek .vitus-button--primary:active,
+.theme-vitusapotek .vitus-button--primary:focus-visible {
+  background-color: var(--vitus-color-brand-primary-active);
+}
+
+[data-theme="vitusapotek"] .vitus-button--secondary,
+.theme-vitusapotek .vitus-button--secondary {
+  color: #475569;
+  background-color: var(--vitus-color-white);
+  border: 2px solid #475569;
+  padding-left: 10px;
+  padding-right: 12px;
+}
+
+[data-theme="vitusapotek"] .vitus-button--secondary:hover,
+.theme-vitusapotek .vitus-button--secondary:hover {
+  color: #0d5c1f;
+  background-color: #f2f9f3;
+  border-color: #0d5c1f;
+}
+
+[data-theme="vitusapotek"] .vitus-button--default,
+.theme-vitusapotek .vitus-button--default {
+  color: var(--vitus-color-text-primary);
+  background-color: transparent;
+  border-color: var(--vitus-color-border-button);
+  border-radius: 50px;
+}
+
+[data-theme="vitusapotek"] .vitus-button--default:hover,
+.theme-vitusapotek .vitus-button--default:hover {
+  background-color: var(--vitus-color-border-button);
+  border-color: transparent;
+}
+
+[data-theme="vitusapotek"] .vitus-input,
+.theme-vitusapotek .vitus-input {
+  width: 100%;
+  min-height: var(--vitus-input-height);
+  padding: 0 var(--vitus-space-4);
+  border: 1px solid var(--vitus-color-border-default);
+  border-radius: var(--vitus-radius-lg);
+  color: var(--vitus-color-text-primary);
+  background-color: var(--vitus-color-white);
+  font: inherit;
+}
+
+[data-theme="vitusapotek"] .vitus-input::placeholder,
+.theme-vitusapotek .vitus-input::placeholder {
+  color: var(--vitus-color-text-muted);
+}
+
+[data-theme="vitusapotek"] .vitus-input:focus,
+.theme-vitusapotek .vitus-input:focus {
+  border-color: var(--vitus-color-brand-lime);
+  outline: none;
+}
+
+[data-theme="vitusapotek"] .vitus-search,
+.theme-vitusapotek .vitus-search {
+  min-height: var(--vitus-search-height);
+  border-radius: var(--vitus-radius-pill-lg);
+}
+
+[data-theme="vitusapotek"] .vitus-card,
+.theme-vitusapotek .vitus-card {
+  background: var(--vitus-color-white);
+  border: 1px solid var(--vitus-color-border-default);
+  border-radius: var(--vitus-radius-lg);
+  padding: var(--vitus-space-4);
+}
+
+[data-theme="vitusapotek"] .vitus-card:hover,
+.theme-vitusapotek .vitus-card:hover {
+  box-shadow: var(--vitus-shadow-card);
+}
+
+[data-theme="vitusapotek"] .vitus-badge--member,
+.theme-vitusapotek .vitus-badge--member {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--vitus-space-2);
+  padding: 6px 10px;
+  border-radius: var(--vitus-radius-sm);
+  color: var(--vitus-color-brand-primary);
+  background: var(--vitus-color-brand-tint);
+  font-size: var(--vitus-font-size-sm);
+  font-weight: var(--vitus-font-weight-semibold);
+}
+
+[data-theme="vitusapotek"] .vitus-badge--promo,
+.theme-vitusapotek .vitus-badge--promo {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: var(--vitus-radius-sm);
+  color: var(--vitus-color-semantic-promo);
+  background: var(--vitus-color-semantic-promo-bg);
+  font-size: var(--vitus-font-size-sm);
+  font-weight: var(--vitus-font-weight-bold);
+}
+
+[data-theme="vitusapotek"] .vitus-header,
+.theme-vitusapotek .vitus-header {
+  min-height: 72px;
+  background: var(--vitus-color-white);
+  border-bottom: 1px solid var(--vitus-color-border-soft);
+}
+
+[data-theme="vitusapotek"] .vitus-footer,
+.theme-vitusapotek .vitus-footer {
+  color: var(--vitus-color-text-primary);
+  background: var(--vitus-color-surface-neutral-soft);
+}
+
+@media (max-width: 639px) {
+  [data-theme="vitusapotek"] h1,
+  .theme-vitusapotek h1 {
+    font-size: 32px;
+    line-height: 36px;
+  }
+
+  [data-theme="vitusapotek"] h2,
+  .theme-vitusapotek h2 {
+    font-size: 28px;
+    line-height: 32px;
+  }
+}

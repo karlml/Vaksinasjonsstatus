@@ -1,0 +1,332 @@
+[
+  {
+    "id": "dTP-IPV",
+    "display_name": "Stivkrampe, difteri, kikhoste og polio",
+    "aliases": [
+      "dTP-IPV",
+      "DTP",
+      "Polio booster"
+    ],
+    "sysvak_codes": [
+      "KOM02",
+      "KOM01",
+      "DTP52",
+      "DTP51",
+      "DT51",
+      "POL03",
+      "POL02",
+      "POL01",
+      "DIF01"
+    ],
+    "preparates": [
+      "Boostrix Polio",
+      "Repevax",
+      "Triaxis",
+      "Tetravac",
+      "IPV-Merieux"
+    ],
+    "duration_years": 10,
+    "required_doses": 1,
+    "is_booster": true,
+    "coverage_rule": "latest_within_duration"
+  },
+  {
+    "id": "MMR",
+    "display_name": "Meslinger, kusma og rode hunder",
+    "aliases": [
+      "MMR",
+      "Meslinger",
+      "Kusma",
+      "Rode hunder"
+    ],
+    "sysvak_codes": [
+      "MMR52",
+      "MES01",
+      "MES51",
+      "MES53",
+      "KUS01",
+      "RUB01"
+    ],
+    "preparates": [
+      "Priorix",
+      "MMR-VaxPro"
+    ],
+    "duration_years": 99,
+    "required_doses": 2,
+    "is_booster": false,
+    "coverage_rule": "minimum_dose_count"
+  },
+  {
+    "id": "Hep A",
+    "display_name": "Hepatitt A",
+    "aliases": [
+      "Hep A",
+      "Hepatitt A",
+      "Havrix",
+      "Vaqta",
+      "Avaxim"
+    ],
+    "sysvak_codes": [
+      "HEP02",
+      "HEP20",
+      "HAT10"
+    ],
+    "preparates": [
+      "Havrix",
+      "Vaqta",
+      "Avaxim",
+      "Twinrix",
+      "Viatim"
+    ],
+    "duration_years": 40,
+    "required_doses": 2,
+    "is_booster": false,
+    "coverage_rule": "minimum_dose_count"
+  },
+  {
+    "id": "Hep B",
+    "display_name": "Hepatitt B",
+    "aliases": [
+      "Hep B",
+      "Hepatitt B",
+      "Engerix",
+      "Fendrix"
+    ],
+    "sysvak_codes": [
+      "HEP01",
+      "HEP20"
+    ],
+    "preparates": [
+      "Engerix B",
+      "Fendrix",
+      "HBVAXPRO",
+      "Twinrix"
+    ],
+    "duration_years": 99,
+    "required_doses": 3,
+    "is_booster": false,
+    "coverage_rule": "minimum_dose_count"
+  },
+  {
+    "id": "Tyf",
+    "display_name": "Tyfoid",
+    "aliases": [
+      "Tyf",
+      "Tyfoid",
+      "Tyfoidvaksine"
+    ],
+    "sysvak_codes": [
+      "TYF01",
+      "TYF02",
+      "TYF03",
+      "HAT10"
+    ],
+    "preparates": [
+      "Typhim Vi",
+      "Typherix",
+      "Vivotif",
+      "Viatim"
+    ],
+    "duration_years": 3,
+    "required_doses": 1,
+    "is_booster": true,
+    "coverage_rule": "latest_within_duration"
+  },
+  {
+    "id": "Rab",
+    "display_name": "Rabies",
+    "aliases": [
+      "Rab",
+      "Rabies",
+      "Rabiesvaksine"
+    ],
+    "sysvak_codes": [
+      "RAB01"
+    ],
+    "preparates": [
+      "Rabipur",
+      "Verorab",
+      "Rabies-Imovax"
+    ],
+    "duration_years": 5,
+    "required_doses": 2,
+    "is_booster": true,
+    "coverage_rule": "minimum_dose_count_with_duration"
+  },
+  {
+    "id": "TBE",
+    "display_name": "Skogflattencefalitt",
+    "aliases": [
+      "TBE",
+      "Skogflattencefalitt"
+    ],
+    "sysvak_codes": [
+      "ENC01"
+    ],
+    "preparates": [
+      "FSME-Immun",
+      "Encepur"
+    ],
+    "duration_years": 5,
+    "required_doses": 3,
+    "is_booster": true,
+    "coverage_rule": "minimum_dose_count_with_duration"
+  },
+  {
+    "id": "Jap",
+    "display_name": "Japansk encefalitt",
+    "aliases": [
+      "Jap",
+      "Japansk encefalitt"
+    ],
+    "sysvak_codes": [
+      "ENC02"
+    ],
+    "preparates": [
+      "Ixiaro"
+    ],
+    "duration_years": 10,
+    "required_doses": 2,
+    "is_booster": true,
+    "coverage_rule": "minimum_dose_count_with_duration"
+  },
+  {
+    "id": "Men ACWY",
+    "display_name": "Meningokokk ACWY",
+    "aliases": [
+      "Men ACWY",
+      "Meningokokk A+C+W+Y"
+    ],
+    "sysvak_codes": [
+      "MK08"
+    ],
+    "preparates": [
+      "Nimenrix",
+      "Menveo",
+      "MenQuadfi"
+    ],
+    "duration_years": 5,
+    "required_doses": 1,
+    "is_booster": true,
+    "coverage_rule": "latest_within_duration"
+  },
+  {
+    "id": "Men B",
+    "display_name": "Meningokokk B",
+    "aliases": [
+      "Men B",
+      "Meningokokk B"
+    ],
+    "sysvak_codes": [
+      "MK09",
+      "MK10"
+    ],
+    "preparates": [
+      "Bexsero",
+      "Trumenba"
+    ],
+    "duration_years": 5,
+    "required_doses": 2,
+    "is_booster": true,
+    "coverage_rule": "minimum_dose_count_with_duration"
+  },
+  {
+    "id": "G",
+    "display_name": "Gulfeber",
+    "aliases": [
+      "G",
+      "Gulfeber",
+      "Yellow fever"
+    ],
+    "sysvak_codes": [
+      "GUL01"
+    ],
+    "preparates": [
+      "Stamaril"
+    ],
+    "duration_years": 99,
+    "required_doses": 1,
+    "is_booster": false,
+    "coverage_rule": "minimum_dose_count"
+  },
+  {
+    "id": "KOL",
+    "display_name": "Kolera",
+    "aliases": [
+      "KOL",
+      "Kolera",
+      "Dukoral",
+      "Vaxchora"
+    ],
+    "sysvak_codes": [
+      "KOL01"
+    ],
+    "preparates": [
+      "Dukoral",
+      "Vaxchora"
+    ],
+    "duration_years": 2,
+    "required_doses": 2,
+    "is_booster": true,
+    "coverage_rule": "minimum_dose_count_with_duration"
+  },
+  {
+    "id": "BCG",
+    "display_name": "Tuberkulose",
+    "aliases": [
+      "BCG",
+      "Tuberkulose"
+    ],
+    "sysvak_codes": [
+      "BCG01"
+    ],
+    "preparates": [
+      "BCG Vaccine AJV"
+    ],
+    "duration_years": 99,
+    "required_doses": 1,
+    "is_booster": false,
+    "coverage_rule": "minimum_dose_count"
+  },
+  {
+    "id": "Influensa",
+    "display_name": "Influensa",
+    "aliases": [
+      "Influensa",
+      "Sesonginfluensa"
+    ],
+    "sysvak_codes": [
+      "INF01",
+      "INF02",
+      "INF03"
+    ],
+    "preparates": [
+      "Vaxigrip",
+      "Influvac",
+      "Fluad",
+      "Fluarix"
+    ],
+    "duration_years": 1,
+    "required_doses": 1,
+    "is_booster": true,
+    "coverage_rule": "latest_within_duration"
+  },
+  {
+    "id": "DEN",
+    "display_name": "Dengue",
+    "aliases": [
+      "Dengue",
+      "Qdenga"
+    ],
+    "sysvak_codes": [
+      "DEN04"
+    ],
+    "preparates": [
+      "Qdenga"
+    ],
+    "duration_years": 4,
+    "required_doses": 2,
+    "is_booster": false,
+    "coverage_rule": "minimum_dose_count"
+  }
+]

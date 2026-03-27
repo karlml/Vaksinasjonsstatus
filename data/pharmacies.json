@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Vitus Majorstuen",
+    "address": "Bogstadveien 12",
+    "city": "Oslo",
+    "availableSlots": ["2026-04-02T09:00:00", "2026-04-02T11:30:00", "2026-04-03T14:00:00"]
+  },
+  {
+    "id": 2,
+    "name": "Vitus Storo",
+    "address": "Vitaminveien 7",
+    "city": "Oslo",
+    "availableSlots": ["2026-04-02T10:00:00", "2026-04-04T15:30:00"]
+  },
+  {
+    "id": 3,
+    "name": "Vitus Bergen Sentrum",
+    "address": "Torgallmenningen 8",
+    "city": "Bergen",
+    "availableSlots": ["2026-04-03T10:15:00", "2026-04-05T12:00:00"]
+  },
+  {
+    "id": 4,
+    "name": "Vitus Trondheim Torg",
+    "address": "Kongens gate 11",
+    "city": "Trondheim",
+    "availableSlots": ["2026-04-06T09:45:00", "2026-04-07T13:15:00"]
+  },
+  {
+    "id": 5,
+    "name": "Vitus Stavanger",
+    "address": "Klubbgata 5",
+    "city": "Stavanger",
+    "availableSlots": ["2026-04-05T09:00:00", "2026-04-07T16:00:00"]
+  }
+]

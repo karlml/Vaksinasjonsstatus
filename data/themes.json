@@ -1,0 +1,211 @@
+[
+  {
+    "id": "vitusapotek",
+    "name": "Vitusapotek",
+    "isActive": true,
+    "guidelines": "# Vitusapotek\n\nClinical, friendly and retail-ready. Rounded surfaces, soft greens and restrained contrast.",
+    "assets": {
+      "logoSvg": "/assets/logos/vitusapotek-logo.svg",
+      "logoPng": "https://www.vitusapotek.no/medias/Vitus-logo-web-test.png",
+      "favicon": "https://www.vitusapotek.no/_ui/favicon.ico",
+      "manifest": "https://www.vitusapotek.no/_ui/manifest.json"
+    },
+    "colors": {
+      "brand": {
+        "primary": "#166729",
+        "primaryDark": "#005B2D",
+        "primaryDeep": "#01540A",
+        "primaryHover": "#29733A",
+        "primaryActive": "#61986E",
+        "linkGreen": "#00884F",
+        "altGreen": "#177424",
+        "lime": "#84BF41",
+        "midGreen": "#58AE57",
+        "brightLime": "#97BE0D",
+        "tint": "rgba(132, 191, 65, 0.2)"
+      },
+      "neutral": {
+        "white": "#FFFFFF",
+        "textPrimary": "#404040",
+        "textSecondary": "#6B6B6A",
+        "textMuted": "#777777",
+        "textSubtle": "#A4A4A4",
+        "textDark": "#1A1A1A",
+        "black": "#000000",
+        "borderDefault": "#E0E0E0",
+        "borderSoft": "#E5E5E5",
+        "borderAlt": "#DDDDDD",
+        "buttonBorder": "#CDD1D5",
+        "surfaceSoft": "#F5F8F9",
+        "surfaceGreenSoft": "#EEF4EF",
+        "surfaceGreenSoftAlt": "#F7FAF2",
+        "surfaceNeutralSoft": "#F9F9F9",
+        "surfaceCoolSoft": "#F2F4F7",
+        "surfaceSlateSoft": "#F1F5F9"
+      },
+      "semantic": {
+        "success": "#166729",
+        "successSoft": "rgba(132, 191, 65, 0.2)",
+        "error": "#D71920",
+        "warning": "#FAA732",
+        "warningBorder": "#FFBB36",
+        "warningBackground": "#FFF7E9",
+        "promo": "#AF4303",
+        "promoBackground": "#F1E0D1",
+        "info": "#2B98CE",
+        "infoAlt": "#0486E0"
+      }
+    },
+    "typography": {
+      "fontFamily": {
+        "base": "\"Lato\", \"Open Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "heading": "\"Lato\", \"Open Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "navigation": "\"Inter\", \"Lato\", \"Open Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "fallback": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      },
+      "fontWeight": {
+        "light": 300,
+        "regular": 400,
+        "semibold": 600,
+        "bold": 700
+      },
+      "fontSize": {
+        "xs": "12px",
+        "sm": "14px",
+        "base": "16px",
+        "lg": "18px",
+        "xl": "20px",
+        "2xl": "24px",
+        "3xl": "32px",
+        "4xl": "40px"
+      },
+      "lineHeight": {
+        "xs": "16px",
+        "sm": "20px",
+        "base": "24px",
+        "lg": "24px",
+        "xl": "24px",
+        "2xl": "28px",
+        "3xl": "36px",
+        "4xl": "44px"
+      },
+      "headings": {
+        "h1": { "fontSize": "40px", "lineHeight": "44px", "fontWeight": 700 },
+        "h2": { "fontSize": "32px", "lineHeight": "36px", "fontWeight": 700 },
+        "h3": { "fontSize": "24px", "lineHeight": "28px", "fontWeight": 700 },
+        "h4": { "fontSize": "20px", "lineHeight": "24px", "fontWeight": 700 }
+      },
+      "mobileHeadings": {
+        "h1": { "fontSize": "32px", "lineHeight": "36px", "fontWeight": 700 },
+        "h2": { "fontSize": "28px", "lineHeight": "32px", "fontWeight": 700 },
+        "h3": { "fontSize": "24px", "lineHeight": "28px", "fontWeight": 700 },
+        "h4": { "fontSize": "20px", "lineHeight": "24px", "fontWeight": 700 }
+      }
+    },
+    "spacing": {
+      "1": "4px",
+      "2": "8px",
+      "3": "12px",
+      "4": "16px",
+      "5": "20px",
+      "6": "24px",
+      "8": "32px",
+      "10": "40px",
+      "12": "48px",
+      "16": "64px"
+    },
+    "radius": {
+      "sm": "4px",
+      "md": "5px",
+      "lg": "10px",
+      "xl": "20px",
+      "pill": "30px",
+      "pillLg": "32px",
+      "full": "100px",
+      "circle": "50%"
+    },
+    "shadows": {
+      "card": "0 0 10px 0 rgba(0, 0, 0, 0.13)",
+      "dropdown": "0 6px 12px rgba(0, 0, 0, 0.175)",
+      "elevated": "0 2px 6px rgba(0, 0, 0, 0.2)",
+      "modal": "0 5px 15px rgba(0, 0, 0, 0.5)"
+    },
+    "components": {
+      "button": {
+        "primary": {
+          "textColor": "#FFFFFF",
+          "background": "#166729",
+          "backgroundHover": "#29733A",
+          "backgroundActive": "#61986E",
+          "borderRadius": "30px",
+          "paddingY": "12px",
+          "paddingX": "24px",
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": 700,
+          "minHeight": "48px"
+        },
+        "secondary": {
+          "textColor": "#475569",
+          "background": "#FFFFFF",
+          "borderColor": "#475569",
+          "backgroundHover": "#F2F9F3",
+          "textHover": "#0D5C1F",
+          "borderHover": "#0D5C1F",
+          "borderRadius": "30px",
+          "paddingY": "12px",
+          "paddingLeft": "10px",
+          "paddingRight": "12px",
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": 700,
+          "minHeight": "48px"
+        },
+        "default": {
+          "textColor": "#404040",
+          "background": "transparent",
+          "borderColor": "#CDD1D5",
+          "backgroundHover": "#CDD1D5",
+          "borderRadius": "50px"
+        }
+      },
+      "input": {
+        "height": "48px",
+        "borderColor": "#E0E0E0",
+        "borderRadius": "10px",
+        "textColor": "#404040",
+        "placeholderColor": "#777777",
+        "focusBorderColor": "#84BF41",
+        "focusRing": "0 0 0 3px rgba(132, 191, 65, 0.25)"
+      },
+      "search": {
+        "height": "48px",
+        "borderRadius": "32px"
+      },
+      "card": {
+        "background": "#FFFFFF",
+        "borderColor": "#E0E0E0",
+        "borderRadius": "10px",
+        "padding": "16px",
+        "shadowHover": "0 0 10px 0 rgba(0, 0, 0, 0.13)"
+      },
+      "badge": {
+        "memberBackground": "rgba(132, 191, 65, 0.2)",
+        "memberText": "#166729",
+        "promoBackground": "#F1E0D1",
+        "promoText": "#AF4303",
+        "borderRadius": "4px"
+      },
+      "header": {
+        "background": "#FFFFFF",
+        "borderColor": "#E5E5E5",
+        "minHeight": "72px"
+      },
+      "footer": {
+        "background": "#F9F9F9",
+        "textColor": "#404040",
+        "linkColor": "#166729"
+      }
+    }
+  }
+]
